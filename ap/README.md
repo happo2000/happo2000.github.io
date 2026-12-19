@@ -19,8 +19,8 @@ The compositions themselves are in the public domain.
 
 Stingray Stew, Root Canal Rag, Black Cobra Rag, Kutlery Katastrophe, Comedic Simplicity,
 Dainlee's Rag, The Night Creeper, Melancholy Memoirs, Honey Bun Blues, Skibidi Brainrot, Dallas,
-Sweet Violets, Summer Mood, Serendipitous Syncopations, Placid Pleasantries and U-Phonic are
-composed by **Cameron Lee Simpson** and licensed under
+Sweet Violets, Summer Mood, Serendipitous Syncopations, Placid Pleasantries, U-Phonic and
+Snowday! are composed by **Cameron Lee Simpson** and licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The files here are adaptations:
 they were converted from his MIDI files to the same note format. They are distributed under the
 same licence, CC BY-SA 4.0.

@@ -332,6 +332,7 @@
 344|Serendipitous Syncopations (2026)|Cameron Lee Simpson|280|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 345|Placid Pleasantries (2025)|Cameron Lee Simpson|328|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 346|U-Phonic (2026)|Cameron Lee Simpson|236|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+347|Snowday! (2026)|Cameron Lee Simpson|235|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 318|Rustle of spring, Op. 32 No. 3|Sinding|151|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 319|The Seasons, Op. 37a: January - At the Fireside|Tchaikovsky|283|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 320|The Seasons, Op. 37a: February - Carnival|Tchaikovsky|164|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
