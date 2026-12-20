@@ -24,3 +24,11 @@ Snowday! are composed by **Cameron Lee Simpson** and licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The files here are adaptations:
 they were converted from his MIDI files to the same note format. They are distributed under the
 same licence, CC BY-SA 4.0.
+
+### Mutopia Project — solo piano
+
+Additional solo-piano MIDI files come from [The Mutopia Project](https://www.mutopiaproject.org/).
+Each song retains its own Public Domain, CC BY or CC BY-SA terms; the other collections' licences
+do not apply to these files. See [the per-song credits and licence links](mutopia-credits.md).
+The MIDI files were converted to the world's compact note format. Public-domain entries remain
+public domain; CC BY and CC BY-SA conversions are distributed under their original licences.
