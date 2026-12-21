@@ -1,6 +1,6 @@
 # Mutopia Project — solo-piano credits
 
-These 349 pieces were downloaded from [The Mutopia Project](https://www.mutopiaproject.org/) on December 20, 2026.
+The 348 pieces listed below were downloaded from [The Mutopia Project](https://www.mutopiaproject.org/) on December 20, 2026. Slot 513 now uses the GiantMIDI-Piano transcription.
 Each linked item page identifies its contributor and source edition. The named contributor below is the maintainer credited by Mutopia.
 Original MIDI files are retained in the Unity project; hosted song files are adaptations converted to its compact note format.
 The table states the licence for each original and converted file. Public-domain entries remain public domain.
@@ -174,7 +174,6 @@ These terms apply to the listed songs individually, independently of the other c
 | 510 | [Consolation, S.172 No.1](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1654) | Liszt | Ryan Prince | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) |
 | 511 | [Consolation, S.172 No.3](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1647) | Liszt | Ryan Prince | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) |
 | 512 | [Consolation, S.172 No.4](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1650) | Liszt | Ryan Prince | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) |
-| 513 | [Second Ballade](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=236) | Liszt | Vassily Checkin (tempo map adapted for Airship Piano) | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 514 | [Variations d'automne](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=973) | Magnenat | Stéphane Magnenat | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | 515 | [Lied Ohne Worte - Opus 102, No. 3 — Op. 102](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=589) | Mendelssohn | Stelios Samelis | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 516 | [Lieder ohne Worte, Op.85 No.1](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1744) | Mendelssohn | Ryan Prince | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
