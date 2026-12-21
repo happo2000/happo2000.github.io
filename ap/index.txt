@@ -1,4 +1,4 @@
-348|Giselle - Pas de deux (1er Acte)|Adam|74|Laurence Sardain, Mutopia #897 (Public Domain); converted
+348|Giselle - Pas de deux (1er Acte)|Adam|74|Laurence Sardain, Mutopia #897 (Public Domain); converted; velocity normalized
 0|España, Op. 165: Prélude|Albéniz|97|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 1|España, Op. 165: Tango|Albéniz|128|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 2|España, Op. 165: Malagueña|Albéniz|177|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -13,32 +13,32 @@
 11|Suite española: Aragon (Fantasia)|Albéniz|242|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 12|Suite española: Castilla (Seguidillas)|Albéniz|154|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 13|Suite española: Cuba (Notturno)|Albéniz|272|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-349|Rumores de la Caleta — 71|Albéniz|264|David Surtees, Mutopia #898 (Public Domain); converted
-350|Chanson de la Folle au Bord de la Mer — Op. 31, No. 8|Alkan|137|Anonymous, Mutopia #2232 (CC BY-SA 4.0); converted
-351|Toccatina — Op.75|Alkan|92|tanukiyarou, Mutopia #2163 (CC BY-SA 4.0); converted
-352|Sonatine — Opus 34. I.|André|98|Bas Wassink, Mutopia #207 (Public Domain); converted
-353|La Native|Anonymous|34|Martin Usher, Mutopia #679 (Public Domain); converted
-354|Les Graces|Anonymous|44|Martin Usher, Mutopia #680 (Public Domain); converted
-355|Alice, Where Art Thou?|Ascher|368|Stan Sanderson, Mutopia #449 (Public Domain); converted
+349|Rumores de la Caleta — 71|Albéniz|221|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+350|Chanson de la Folle au Bord de la Mer — Op. 31, No. 8|Alkan|165|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+351|Toccatina — Op.75|Alkan|92|tanukiyarou, Mutopia #2163 (CC BY-SA 4.0); converted; velocity normalized
+352|Sonatine — Opus 34. I.|André|98|Bas Wassink, Mutopia #207 (Public Domain); converted; velocity normalized
+353|La Native|Anonymous|34|Martin Usher, Mutopia #679 (Public Domain); converted; velocity normalized
+354|Les Graces|Anonymous|44|Martin Usher, Mutopia #680 (Public Domain); converted; velocity normalized
+355|Alice, Where Art Thou?|Ascher|368|Stan Sanderson, Mutopia #449 (Public Domain); converted; velocity normalized
 14|Prelude and Fugue in C, BWV 846|Bach|228|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 15|The Well-Tempered Clavier Part I, BWV 846-869: Prelude and Fugue in C minor BWV 847|Bach|192|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 16|The Well-Tempered Clavier Part I, BWV 846-869: Prelude and Fugue in D major BWV 850|Bach|175|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-356|Air — BWV Anh. 131|Bach|30|Anonymous, Mutopia #767 (CC BY-SA 2.5); converted
-357|Aria “Warum betrübst du dich” — BWV 516|Bach|66|Steven McDougall, Mutopia #1622 (Public Domain); converted
-358|Chorale prelude “Wer nur den lieben Gott läßt walten” — BWV Anh. 691|Bach|35|Steven McDougall, Mutopia #1616 (Public Domain); converted
-359|Chorale setting "Gib dich zufrieden und sei stille" in D minor — BWV 511|Bach|42|Steven McDougall, Mutopia #1009 (Public Domain); converted
-360|Chorale setting "Gib dich zufrieden und sei stille" in E minor — BWV 512|Bach|42|Steven McDougall, Mutopia #1010 (Public Domain); converted
-361|Chorale setting "Gib dich zufrieden und sei stille" in F major — BWV 510|Bach|25|Steven McDougall, Mutopia #1006 (Public Domain); converted
-362|Ermuntre dich, mein schwacher Geist — Schmellis Gesangbuch, No. 16|Bach|61|David McNamara, Mutopia #2106 (Public Domain); converted
-363|Gott, wie gross ist deine Güte — Schmellis Gesangbuch, No. 26|Bach|57|David McNamara, Mutopia #2009 (Public Domain); converted
-364|March in E-flat major — BWV Anh. 127|Bach|73|Steven McDougall, Mutopia #1614 (Public Domain); converted
-365|Minuet in A minor — BWV Anh. 120|Bach|66|Steven McDougall, Mutopia #1612 (Public Domain); converted
-366|Minuet in B-flat major — BWV Anh. 118|Bach|80|Steven McDougall, Mutopia #1014 (Public Domain); converted
-367|Minuet in C minor — BWV Anh. 121|Bach|42|Steven McDougall, Mutopia #1613 (Public Domain); converted
-368|Polonaise in D minor — BWV Anh. 128|Bach|47|Steven McDougall, Mutopia #1615 (Public Domain); converted
-369|Polonaise in F major — BWV Anh. 117a|Bach|50|Steven McDougall, Mutopia #1013 (Public Domain); converted
-370|Polonaise in F major — BWV Anh. 117b|Bach|50|Steven McDougall, Mutopia #1015 (Public Domain); converted
-371|Polonaise in G minor — BWV Anh. 119|Bach|50|Steven McDougall, Mutopia #1016 (Public Domain); converted
+356|Air — BWV Anh. 131|Bach|62|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+357|Aria “Warum betrübst du dich” — BWV 516|Bach|66|Steven McDougall, Mutopia #1622 (Public Domain); converted; velocity normalized
+358|Chorale prelude “Wer nur den lieben Gott läßt walten” — BWV Anh. 691|Bach|35|Steven McDougall, Mutopia #1616 (Public Domain); converted; velocity normalized
+359|Chorale setting "Gib dich zufrieden und sei stille" in D minor — BWV 511|Bach|42|Steven McDougall, Mutopia #1009 (Public Domain); converted; velocity normalized
+360|Chorale setting "Gib dich zufrieden und sei stille" in E minor — BWV 512|Bach|42|Steven McDougall, Mutopia #1010 (Public Domain); converted; velocity normalized
+361|Chorale setting "Gib dich zufrieden und sei stille" in F major — BWV 510|Bach|25|Steven McDougall, Mutopia #1006 (Public Domain); converted; velocity normalized
+362|Ermuntre dich, mein schwacher Geist — Schmellis Gesangbuch, No. 16|Bach|61|David McNamara, Mutopia #2106 (Public Domain); converted; velocity normalized
+363|Gott, wie gross ist deine Güte — Schmellis Gesangbuch, No. 26|Bach|57|David McNamara, Mutopia #2009 (Public Domain); converted; velocity normalized
+364|March in E-flat major — BWV Anh. 127|Bach|109|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+365|Minuet in A minor — BWV Anh. 120|Bach|95|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+366|Minuet in B-flat major — BWV Anh. 118|Bach|86|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+367|Minuet in C minor — BWV Anh. 121|Bach|42|Steven McDougall, Mutopia #1613 (Public Domain); converted; velocity normalized
+368|Polonaise in D minor — BWV Anh. 128|Bach|84|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+369|Polonaise in F major — BWV Anh. 117a|Bach|118|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+370|Polonaise in F major — BWV Anh. 117b|Bach|50|Steven McDougall, Mutopia #1015 (Public Domain); converted; velocity normalized
+371|Polonaise in G minor — BWV Anh. 119|Bach|50|Steven McDougall, Mutopia #1016 (Public Domain); converted; velocity normalized
 17|Islamej (Oriental fantasia)|Balakirew|497|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 18|Sonata No. 5 C minor, Op. 10/1: I. Allegro molto e con brio|Beethoven|394|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 19|Sonata No. 5 C minor, Op. 10/1: II. Adagio molto|Beethoven|394|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -69,35 +69,35 @@
 44|Sonata No. 29 Bb major (Hammerklavier), Op. 106: II. Scherzo|Beethoven|138|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 45|Sonata No. 29 Bb major (Hammerklavier), Op. 106: III. Adagio sostenuto|Beethoven|766|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 46|Sonata No. 29 Bb major (Hammerklavier), Op. 106: IV. Largo - Allegro|Beethoven|646|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-372|Menuett Op. WoO 82|Beethoven|198|Stelios Samelis, Mutopia #904 (Public Domain); converted
-373|Prelude Op. WoO 55|Beethoven|178|Stelios Samelis, Mutopia #939 (Public Domain); converted
-374|Rondo A Capriccio — Op. 129|Beethoven|393|Magnus Lewis-Smith, Mutopia #498 (Public Domain); converted
-375|Seven Variations - Opus WoO 78|Beethoven|379|Stelios Samelis, Mutopia #1024 (Public Domain); converted
-376|Six Variations — Op. 76|Beethoven|311|Stelios Samelis, Mutopia #934 (Public Domain); converted
-377|Sonata No. 1 (1st Movement: Allegro) — Op. 2, No. 1|Beethoven|193|Stelios Samelis, Mutopia #1211 (Public Domain); converted
+372|Menuett Op. WoO 82|Beethoven|198|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+373|Prelude Op. WoO 55|Beethoven|190|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+374|Rondo A Capriccio — Op. 129|Beethoven|338|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+375|Seven Variations - Opus WoO 78|Beethoven|527|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+376|Six Variations — Op. 76|Beethoven|311|Stelios Samelis, Mutopia #934 (Public Domain); converted; velocity normalized
+377|Sonata No. 1 (1st Movement: Allegro) — Op. 2, No. 1|Beethoven|223|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 378|Sonata No. 1 (2nd Movement: Adagio) — Op. 2, No. 1|Beethoven|240|Javier Ruiz-Alma, Mutopia #2070 (CC BY-SA 4.0); converted
-379|Sonata No. 1 (3rd Movement: Allegretto) — Op. 2, No. 1|Beethoven|80|Stelios Samelis, Mutopia #1276 (Public Domain); converted
-380|Sonata No. 1 (4th Movement: Prestissimo) — Op. 2, No. 1|Beethoven|265|Stelios Samelis, Mutopia #1277 (Public Domain); converted
-381|Sonata No. 17 (1st Movement: Largo - Allegro) — Op. 31, No. 2|Beethoven|375|Stelios Samelis, Mutopia #1509 (Public Domain); converted
+379|Sonata No. 1 (3rd Movement: Allegretto) — Op. 2, No. 1|Beethoven|228|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+380|Sonata No. 1 (4th Movement: Prestissimo) — Op. 2, No. 1|Beethoven|304|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+381|Sonata No. 17 (1st Movement: Largo - Allegro) — Op. 31, No. 2|Beethoven|517|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 382|Sonata No. 17 (2nd Movement: Adagio) — Op. 31, No. 2|Beethoven|472|Stelios Samelis, Mutopia #1510 (Public Domain); converted
-383|Sonata No. 19 (1st Movement: Andante) — Op. 49, No. 1|Beethoven|136|Stelios Samelis, Mutopia #912 (Public Domain); converted
-384|Sonata No. 19 (2nd Movement: Rondo-Allegro) — Op. 49, No. 1|Beethoven|240|Stelios Samelis, Mutopia #913 (Public Domain); converted
-385|Sonata No. 20 (1st Movement: Allegro, ma non troppo) — Op. 49, No. 2|Beethoven|207|Stelios Samelis, Mutopia #776 (Public Domain); converted
-386|Sonata No. 20 (2nd Movement: Tempo di Menuetto) — Op. 49, No. 2|Beethoven|163|Stelios Samelis, Mutopia #777 (Public Domain); converted
-387|Sonata No. 24 (1st Movement: Adagio cantabile) — Op. 78|Beethoven|201|Stelios Samelis, Mutopia #1137 (Public Domain); converted
-388|Sonata No. 24 (2nd Movement: Allegro vivace) — Op. 78|Beethoven|175|Stelios Samelis, Mutopia #1161 (Public Domain); converted
-389|Sonata No. 25 (1st Movement: Presto alla tedesca) — Op. 79|Beethoven|151|Stelios Samelis, Mutopia #955 (Public Domain); converted
-390|Sonata No. 25 (2nd Movement: Andante) — Op. 79|Beethoven|128|Stelios Samelis, Mutopia #956 (Public Domain); converted
-391|Sonata No. 25 (3rd Movement: Vivace) — Op. 79|Beethoven|104|Stelios Samelis, Mutopia #957 (Public Domain); converted
-392|Sonata No. 32 (1st Movement) — Op. 111|Beethoven|439|Stelios Samelis, Mutopia #1022 (Public Domain); converted
-393|Sonata No. 6 (1st Movement: Allegro) — Op. 10, No. 2|Beethoven|257|Stelios Samelis, Mutopia #992 (Public Domain); converted
-394|Sonata No. 6 (2nd Movement: Allegretto) — Op. 10, No. 2|Beethoven|173|Stelios Samelis, Mutopia #993 (Public Domain); converted
-395|Sonata No. 6 (3rd Movement: Presto) — Op. 10, No. 2|Beethoven|123|Stelios Samelis, Mutopia #994 (Public Domain); converted
-396|Symphony no. 5, Piano reduction — Op. 67|Beethoven|283|Magnus Lewis-Smith, Mutopia #497 (Public Domain); converted
+383|Sonata No. 19 (1st Movement: Andante) — Op. 49, No. 1|Beethoven|314|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+384|Sonata No. 19 (2nd Movement: Rondo-Allegro) — Op. 49, No. 1|Beethoven|211|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+385|Sonata No. 20 (1st Movement: Allegro, ma non troppo) — Op. 49, No. 2|Beethoven|279|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+386|Sonata No. 20 (2nd Movement: Tempo di Menuetto) — Op. 49, No. 2|Beethoven|183|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+387|Sonata No. 24 (1st Movement: Adagio cantabile) — Op. 78|Beethoven|201|Stelios Samelis, Mutopia #1137 (Public Domain); converted; velocity normalized
+388|Sonata No. 24 (2nd Movement: Allegro vivace) — Op. 78|Beethoven|175|Stelios Samelis, Mutopia #1161 (Public Domain); converted; velocity normalized
+389|Sonata No. 25 (1st Movement: Presto alla tedesca) — Op. 79|Beethoven|292|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+390|Sonata No. 25 (2nd Movement: Andante) — Op. 79|Beethoven|162|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+391|Sonata No. 25 (3rd Movement: Vivace) — Op. 79|Beethoven|124|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+392|Sonata No. 32 (1st Movement) — Op. 111|Beethoven|439|Stelios Samelis, Mutopia #1022 (Public Domain); converted; velocity normalized
+393|Sonata No. 6 (1st Movement: Allegro) — Op. 10, No. 2|Beethoven|338|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+394|Sonata No. 6 (2nd Movement: Allegretto) — Op. 10, No. 2|Beethoven|249|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+395|Sonata No. 6 (3rd Movement: Presto) — Op. 10, No. 2|Beethoven|229|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+396|Symphony no. 5, Piano reduction — Op. 67|Beethoven|283|Magnus Lewis-Smith, Mutopia #497 (Public Domain); converted; velocity normalized
 397|3. Satz aus der Sonate in G-Dur|Benda|122|Rune Zedeler, Mutopia #45 (Public Domain); converted
-398|Carmen - Prelude|Bizet|167|Alex O'S, Mutopia #635 (CC BY-SA 2.5); converted
-399|Entr'acte|Bizet|180|Alex O'S, Mutopia #649 (CC BY-SA 2.5); converted
-400|Les Deux Anges|Blumenthal|231|Stan Sanderson, Mutopia #611 (Public Domain); converted
+398|Carmen - Prelude|Bizet|167|Alex O'S, Mutopia #635 (CC BY-SA 2.5); converted; velocity normalized
+399|Entr'acte|Bizet|180|Alex O'S, Mutopia #649 (CC BY-SA 2.5); converted; velocity normalized
+400|Les Deux Anges|Blumenthal|231|Stan Sanderson, Mutopia #611 (Public Domain); converted; velocity normalized
 47|Petite Suite: In the monastery|Borodin|261|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 48|Petite Suite: Intermezzo|Borodin|165|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 49|Petite Suite: Mazurka|Borodin|191|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -114,10 +114,10 @@
 60|3 Intermezzi, Op. 117: No. 1|Brahms|279|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 61|3 Intermezzi, Op. 117: No. 2|Brahms|230|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 62|4 Piano pieces, Op. 119: Rhapsodie|Brahms|297|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-401|2. Intermezzo — Op. 118, No. 2|Brahms|281|Aron Fay, Mutopia #535 (Public Domain); converted
-402|Waltz No. 10 — Op. 39|Brahms|38|John Mamoun, Mutopia #2164 (Public Domain); converted
-403|Waltz No. 15 — Op. 39|Brahms|70|Brian D. Rude, Mutopia #794 (Public Domain); converted
-404|Toccatina|Brown|132|Silas Brown, Mutopia #1450 (CC BY 3.0); converted
+401|2. Intermezzo — Op. 118, No. 2|Brahms|351|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+402|Waltz No. 10 — Op. 39|Brahms|37|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+403|Waltz No. 15 — Op. 39|Brahms|95|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+404|Toccatina|Brown|132|Silas Brown, Mutopia #1450 (CC BY 3.0); converted; velocity normalized
 63|Etudes, Op. 109: The pearls|Burgmueller|86|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 64|Etudes, Op. 109: The Fountain|Burgmueller|113|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 65|Etudes, Op. 109: Agitato|Burgmueller|92|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -127,13 +127,13 @@
 69|Etudes, Op. 109: The sylphs|Burgmueller|90|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 70|Etudes, Op. 109: Separation|Burgmueller|77|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 71|Etudes, Op. 109: Spinning Song|Burgmueller|105|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-405|Ballade — Opus 100.|Burgmueller|85|Bas Wassink, Mutopia #227 (Public Domain); converted
-406|Consolation — Opus 100.|Burgmueller|43|Bas Wassink, Mutopia #224 (Public Domain); converted
+405|Ballade — Opus 100.|Burgmueller|85|Bas Wassink, Mutopia #227 (Public Domain); converted; velocity normalized
+406|Consolation — Opus 100.|Burgmueller|43|Bas Wassink, Mutopia #224 (Public Domain); converted; velocity normalized
 407|Douce Plainte — Opus 100.|Burgmueller|36|Bas Wassink, Mutopia #228 (Public Domain); converted
-408|EL PERDÓN DE PLOËRMEL|Burgmueller|987|Alberto Corella, Mutopia #972 (Public Domain); converted
+408|EL PERDÓN DE PLOËRMEL|Burgmueller|987|Alberto Corella, Mutopia #972 (Public Domain); converted; velocity normalized
 409|Innocence — Opus 100.|Burgmueller|29|Bas Wassink, Mutopia #214 (Public Domain); converted
-410|Inquiétude — Opus 100.|Burgmueller|28|Bas Wassink, Mutopia #230 (Public Domain); converted
-411|L'Adieu — Opus 100.|Burgmueller|55|Bas Wassink, Mutopia #223 (Public Domain); converted
+410|Inquiétude — Opus 100.|Burgmueller|28|Bas Wassink, Mutopia #230 (Public Domain); converted; velocity normalized
+411|L'Adieu — Opus 100.|Burgmueller|55|Bas Wassink, Mutopia #223 (Public Domain); converted; velocity normalized
 412|l'Arabesque — Opus 100.|Burgmueller|28|Bas Wassink, Mutopia #203 (Public Domain); converted
 413|La Babillarde — Opus 100.|Burgmueller|31|Bas Wassink, Mutopia #229 (Public Domain); converted
 414|La Bergeronnette — Opus 100.|Burgmueller|24|Bas Wassink, Mutopia #222 (Public Domain); converted
@@ -143,8 +143,8 @@
 418|La Pastorale — Opus 100.|Burgmueller|53|Bas Wassink, Mutopia #218 (Public Domain); converted
 419|La Petite Réunion — Opus 100.|Burgmueller|49|Bas Wassink, Mutopia #219 (Public Domain); converted
 420|La Styrienne — Opus 100.|Burgmueller|39|Bas Wassink, Mutopia #225 (Public Domain); converted
-421|Le Courant Limpide — Opus 100.|Burgmueller|24|Bas Wassink, Mutopia #216 (Public Domain); converted
-422|Progrès — Opus 100.|Burgmueller|31|Bas Wassink, Mutopia #215 (Public Domain); converted
+421|Le Courant Limpide — Opus 100.|Burgmueller|24|Bas Wassink, Mutopia #216 (Public Domain); converted; velocity normalized
+422|Progrès — Opus 100.|Burgmueller|31|Bas Wassink, Mutopia #215 (Public Domain); converted; velocity normalized
 423|Tendre Fleur — Opus 100.|Burgmueller|39|Bas Wassink, Mutopia #221 (Public Domain); converted
 331|Stingray Stew (2026)|Cameron Lee Simpson|268|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 332|Root Canal Rag (2024)|Cameron Lee Simpson|170|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
@@ -215,17 +215,17 @@
 118|Polonaise Ab major, Op. 53|Chopin|355|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 119|Fantaisie-Impromptu, Op. 66|Chopin|276|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 424|Ballade number 4 — O 52|Chopin|719|Bruce J Keeler, Mutopia #422 (Public Domain); converted
-425|Etüde a-moll — Op. 10, No. 2|Chopin|84|Roland Goretzki, Mutopia #508 (Public Domain); converted
+425|Etüde a-moll — Op. 10, No. 2|Chopin|84|Roland Goretzki, Mutopia #508 (Public Domain); converted; velocity normalized
 426|Etüde f-moll — Op. 10, No. 9|Chopin|85|Roland Goretzki, Mutopia #484 (Public Domain); converted
-427|Mazurka: Op.33, No.1|Chopin|147|Ryan Prince, Mutopia #1682 (CC BY 3.0); converted
-428|Mazurka: Op.6, No.1|Chopin|222|Ryan Prince, Mutopia #1687 (CC BY 3.0); converted
-429|Nocturne — Op. 9, No. 2|Chopin|204|Renato Biolcati Rinaldi, Mutopia #1590 (CC BY-SA 3.0); converted
-430|Nocturne No. 1 in B-flat minor — Op. 9, No. 1|Chopin|266|Benjamin D. Esham, Mutopia #582 (CC BY-SA 2.5); converted
-431|Nocturne No. 19 in E minor — Op. 72, No. 1|Chopin|197|Benjamin D. Esham, Mutopia #509 (CC BY-SA 4.0); converted
-432|Nocturne No. 3 — Opus 9, No. 3|Chopin|327|Glen Larsen, Mutopia #1955 (CC BY-SA 4.0); converted
-433|Prelude — Op. 45|Chopin|200|Keith OHara, Mutopia #1776 (Public Domain); converted
-434|Trois Nouvelles Etudes, No. 1 F Minor — B.130|Chopin|163|Romain Behar, Mutopia #1895 (Public Domain); converted
-435|Valse Op. 64, No. 1 ('Minute Waltz')|Chopin|92|Magnus Lewis-Smith, Mutopia #483 (Public Domain); converted
+427|Mazurka: Op.33, No.1|Chopin|86|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+428|Mazurka: Op.6, No.1|Chopin|163|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+429|Nocturne — Op. 9, No. 2|Chopin|268|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+430|Nocturne No. 1 in B-flat minor — Op. 9, No. 1|Chopin|266|Benjamin D. Esham, Mutopia #582 (CC BY-SA 2.5); converted; velocity normalized
+431|Nocturne No. 19 in E minor — Op. 72, No. 1|Chopin|197|Benjamin D. Esham, Mutopia #509 (CC BY-SA 4.0); converted; velocity normalized
+432|Nocturne No. 3 — Opus 9, No. 3|Chopin|327|Glen Larsen, Mutopia #1955 (CC BY-SA 4.0); converted; velocity normalized
+433|Prelude — Op. 45|Chopin|297|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+434|Trois Nouvelles Etudes, No. 1 F Minor — B.130|Chopin|163|Romain Behar, Mutopia #1895 (Public Domain); converted; velocity normalized
+435|Valse Op. 64, No. 1 ('Minute Waltz')|Chopin|92|Magnus Lewis-Smith, Mutopia #483 (Public Domain); converted; velocity normalized
 436|Walzer h-moll — Op. 69, No. 2|Chopin|174|Roland Goretzki, Mutopia #511 (Public Domain); converted
 120|Sonatina Op. 36 No. 1: I. Spiritoso|Clementi|92|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 121|Sonatina Op. 36 No. 1: II. Andante|Clementi|73|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -244,36 +244,36 @@
 134|Sonatina Op. 36 No. 5: III. Rondo. Allegro di molto|Clementi|178|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 135|Sonatina Op. 36 No. 6: I. Allegro con spirito|Clementi|322|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 136|Sonatina Op. 36 No. 6: II. Rondo. Allegretto spiritoso.|Clementi|138|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-437|Ellen's Song|Comeau|23|John Comeau, Mutopia #853 (CC BY-SA 2.5); converted
-438|160 Eight-Measure Exercises, No. 1 — Op. 821, No. 1|Czerny|19|Manuel Castejon Limas, Mutopia #2060 (Public Domain); converted
-439|160 Eight-Measure Exercises, No. 10 — Op. 821, No. 10|Czerny|10|Manuel Castejon Limas, Mutopia #2073 (Public Domain); converted
-440|160 Eight-Measure Exercises, No. 11 — Op. 821, No. 11|Czerny|32|Manuel Castejon Limas, Mutopia #2076 (Public Domain); converted
-441|160 Eight-Measure Exercises, No. 12 — Op. 821, No. 12|Czerny|32|Manuel Castejon Limas, Mutopia #2077 (Public Domain); converted
-442|160 Eight-Measure Exercises, No. 13 — Op. 821, No. 13|Czerny|19|Manuel Castejon Limas, Mutopia #2078 (Public Domain); converted
-443|160 Eight-Measure Exercises, No. 14 — Op. 821, No. 14|Czerny|15|Manuel Castejon Limas, Mutopia #2079 (Public Domain); converted
-444|160 Eight-Measure Exercises, No. 15 — Op. 821, No. 15|Czerny|10|Manuel Castejon Limas, Mutopia #2081 (Public Domain); converted
-445|160 Eight-Measure Exercises, No. 16 — Op. 821, No. 16|Czerny|17|Manuel Castejon Limas, Mutopia #2082 (Public Domain); converted
-446|160 Eight-Measure Exercises, No. 17 — Op. 821, No. 17|Czerny|32|Manuel Castejon Limas, Mutopia #2083 (Public Domain); converted
-447|160 Eight-Measure Exercises, No. 18 — Op. 821, No. 18|Czerny|20|Manuel Castejon Limas, Mutopia #2084 (Public Domain); converted
+437|Ellen's Song|Comeau|23|John Comeau, Mutopia #853 (CC BY-SA 2.5); converted; velocity normalized
+438|160 Eight-Measure Exercises, No. 1 — Op. 821, No. 1|Czerny|19|Manuel Castejon Limas, Mutopia #2060 (Public Domain); converted; velocity normalized
+439|160 Eight-Measure Exercises, No. 10 — Op. 821, No. 10|Czerny|10|Manuel Castejon Limas, Mutopia #2073 (Public Domain); converted; velocity normalized
+440|160 Eight-Measure Exercises, No. 11 — Op. 821, No. 11|Czerny|22|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+441|160 Eight-Measure Exercises, No. 12 — Op. 821, No. 12|Czerny|17|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+442|160 Eight-Measure Exercises, No. 13 — Op. 821, No. 13|Czerny|19|Manuel Castejon Limas, Mutopia #2078 (Public Domain); converted; velocity normalized
+443|160 Eight-Measure Exercises, No. 14 — Op. 821, No. 14|Czerny|23|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+444|160 Eight-Measure Exercises, No. 15 — Op. 821, No. 15|Czerny|10|Manuel Castejon Limas, Mutopia #2081 (Public Domain); converted; velocity normalized
+445|160 Eight-Measure Exercises, No. 16 — Op. 821, No. 16|Czerny|16|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+446|160 Eight-Measure Exercises, No. 17 — Op. 821, No. 17|Czerny|18|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+447|160 Eight-Measure Exercises, No. 18 — Op. 821, No. 18|Czerny|20|Manuel Castejon Limas, Mutopia #2084 (Public Domain); converted; velocity normalized
 448|160 Eight-Measure Exercises, No. 19 — Op. 821, No. 19|Czerny|15|Manuel Castejon Limas, Mutopia #2085 (Public Domain); converted
-449|160 Eight-Measure Exercises, No. 2 — Op. 821, No. 2|Czerny|14|Manuel Castejon Limas, Mutopia #2061 (Public Domain); converted
-450|160 Eight-Measure Exercises, No. 3 — Op. 821, No. 3|Czerny|19|Manuel Castejon Limas, Mutopia #2062 (Public Domain); converted
-451|160 Eight-Measure Exercises, No. 4 — Op. 821, No. 4|Czerny|15|Manuel Castejon Limas, Mutopia #2063 (Public Domain); converted
-452|160 Eight-Measure Exercises, No. 5 — Op. 821, No. 5|Czerny|25|Manuel Castejon Limas, Mutopia #2066 (Public Domain); converted
-453|160 Eight-Measure Exercises, No. 6 — Op. 821, No. 6|Czerny|25|Manuel Castejon Limas, Mutopia #2067 (Public Domain); converted
-454|160 Eight-Measure Exercises, No. 7 — Op. 821, No. 7|Czerny|32|Manuel Castejon Limas, Mutopia #2068 (Public Domain); converted
-455|160 Eight-Measure Exercises, No. 8 — Op. 821, No. 8|Czerny|19|Manuel Castejon Limas, Mutopia #2069 (Public Domain); converted
-456|160 Eight-Measure Exercises, No. 9 — Op. 821, No. 9|Czerny|25|Manuel Castejon Limas, Mutopia #2072 (Public Domain); converted
+449|160 Eight-Measure Exercises, No. 2 — Op. 821, No. 2|Czerny|14|Manuel Castejon Limas, Mutopia #2061 (Public Domain); converted; velocity normalized
+450|160 Eight-Measure Exercises, No. 3 — Op. 821, No. 3|Czerny|19|Manuel Castejon Limas, Mutopia #2062 (Public Domain); converted; velocity normalized
+451|160 Eight-Measure Exercises, No. 4 — Op. 821, No. 4|Czerny|15|Manuel Castejon Limas, Mutopia #2063 (Public Domain); converted; velocity normalized
+452|160 Eight-Measure Exercises, No. 5 — Op. 821, No. 5|Czerny|26|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+453|160 Eight-Measure Exercises, No. 6 — Op. 821, No. 6|Czerny|25|Manuel Castejon Limas, Mutopia #2067 (Public Domain); converted; velocity normalized
+454|160 Eight-Measure Exercises, No. 7 — Op. 821, No. 7|Czerny|15|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+455|160 Eight-Measure Exercises, No. 8 — Op. 821, No. 8|Czerny|19|Manuel Castejon Limas, Mutopia #2069 (Public Domain); converted; velocity normalized
+456|160 Eight-Measure Exercises, No. 9 — Op. 821, No. 9|Czerny|14|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 457|50 Melodische Übungsstücke, No. 1 — Op. 840, No. 1|Czerny|57|Manuela, Mutopia #2146 (Public Domain); converted
 458|50 Melodische Übungsstücke, No. 10 — Op. 840, No. 10|Czerny|65|Manuela, Mutopia #2177 (Public Domain); converted
 459|50 Melodische Übungsstücke, No. 2 — Op. 840, No. 2|Czerny|51|Manuela, Mutopia #2147 (Public Domain); converted
-460|50 Melodische Übungsstücke, No. 3 — Op. 840, No. 3|Czerny|57|Manuela, Mutopia #2148 (Public Domain); converted
-461|50 Melodische Übungsstücke, No. 4 — Op. 840, No. 4|Czerny|70|Manuela, Mutopia #2149 (Public Domain); converted
-462|50 Melodische Übungsstücke, No. 5 — Op. 840, No. 5|Czerny|58|Manuela, Mutopia #2150 (Public Domain); converted
+460|50 Melodische Übungsstücke, No. 3 — Op. 840, No. 3|Czerny|57|Manuela, Mutopia #2148 (Public Domain); converted; velocity normalized
+461|50 Melodische Übungsstücke, No. 4 — Op. 840, No. 4|Czerny|70|Manuela, Mutopia #2149 (Public Domain); converted; velocity normalized
+462|50 Melodische Übungsstücke, No. 5 — Op. 840, No. 5|Czerny|58|Manuela, Mutopia #2150 (Public Domain); converted; velocity normalized
 463|50 Melodische Übungsstücke, No. 6 — Op. 840, No. 6|Czerny|44|Manuela, Mutopia #2151 (Public Domain); converted
 464|50 Melodische Übungsstücke, No. 7 — Op. 840, No. 7|Czerny|50|Manuela, Mutopia #2152 (Public Domain); converted
-465|50 Melodische Übungsstücke, No. 8 — Op. 840, No. 8|Czerny|33|Manuela, Mutopia #2153 (Public Domain); converted
-466|50 Melodische Übungsstücke, No. 9 — Op. 840, No. 9|Czerny|49|Manuela, Mutopia #2154 (Public Domain); converted
+465|50 Melodische Übungsstücke, No. 8 — Op. 840, No. 8|Czerny|33|Manuela, Mutopia #2153 (Public Domain); converted; velocity normalized
+466|50 Melodische Übungsstücke, No. 9 — Op. 840, No. 9|Czerny|49|Manuela, Mutopia #2154 (Public Domain); converted; velocity normalized
 137|Suite bergamasque: Prélude|Debussy|240|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 138|Suite bergamasque: Menuet|Debussy|251|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 139|Clair de Lune|Debussy|251|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -284,14 +284,14 @@
 144|Children's Corner: The snow is dancing|Debussy|145|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 145|Children's Corner: The little Shepherd|Debussy|136|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 146|Children's Corner: Golli's cake walk|Debussy|145|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-467|Deuxième Arabesque — L66 No.2|Debussy|220|Knute Snortum, Mutopia #1994 (CC BY-SA 4.0); converted
+467|Deuxième Arabesque — L66 No.2|Debussy|220|Knute Snortum, Mutopia #1994 (CC BY-SA 4.0); converted; velocity normalized
 468|Prélude 4: Les sons et les parfums tournent dans l'air du soir — CD 125; L.117|Debussy|132|Knute Snortum, Mutopia #2002 (CC BY-SA 4.0); converted
-469|Première Arabesque — L66 No.1|Debussy|178|Keith OHara, Mutopia #1777 (Public Domain); converted
-470|Enchanted Island|Doonan|154|Stephen Charles Doonan, Mutopia #536 (CC BY-SA 2.5); converted
-471|Nocturne — H.37|Field|259|Alex Schreiber, Mutopia #2137 (CC BY-SA 4.0); converted
+469|Première Arabesque — L66 No.1|Debussy|258|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+470|Enchanted Island|Doonan|154|Stephen Charles Doonan, Mutopia #536 (CC BY-SA 2.5); converted; velocity normalized
+471|Nocturne — H.37|Field|259|Alex Schreiber, Mutopia #2137 (CC BY-SA 4.0); converted; velocity normalized
 147|53 Studies on Études on Frédéric Chopin: No. 1|Godowsky|93|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 148|Transcription Albéniz: Tango|Godowsky|158|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-472|The Dying Swan — Op. 100|Gottschalk|260|Anonymous, Mutopia #942 (Public Domain); converted
+472|The Dying Swan — Op. 100|Gottschalk|227|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 149|Danzas españolas: No. 2 - Oriental|Granados|209|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 150|Danzas españolas: No. 3 - Zarabanda|Granados|191|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 151|Danzas españolas: No. 4 - Villanesca|Granados|284|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -311,11 +311,11 @@
 165|Wedding Day at Troldhaugen|Grieg|331|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 166|Lyric Pieces Book X, Op. 71: No. 1 - Once upon a Time|Grieg|258|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 167|Lyric Pieces Book X, Op. 71: No. 3 - Puck|Grieg|86|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-473|Albumblatt in E minor — Op 12, No 7|Grieg|71|Knute Snortum, Mutopia #2194 (CC BY-SA 4.0); converted
-474|Ases Tod — O 46, No. 2|Grieg|218|Deborah Lowrey, Mutopia #246 (Public Domain); converted
+473|Albumblatt in E minor — Op 12, No 7|Grieg|71|Knute Snortum, Mutopia #2194 (CC BY-SA 4.0); converted; velocity normalized
+474|Ases Tod — O 46, No. 2|Grieg|218|Deborah Lowrey, Mutopia #246 (Public Domain); converted; velocity normalized
 475|In the Hall of the Mountain King — Op. 46, No. 4|Grieg|147|Coyau, Mutopia #1888 (Public Domain); converted
-476|Lualåt (The Mountaineer's Song) — Op. 73, No. 7|Grieg|152|Ted Stanion, Mutopia #1628 (Public Domain); converted
-477|Sonatina in B-flat Major — HWV 585|Handel|40|David Maddock, Mutopia #98 (Public Domain); converted
+476|Lualåt (The Mountaineer's Song) — Op. 73, No. 7|Grieg|284|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+477|Sonatina in B-flat Major — HWV 585|Handel|47|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 168|Piano Sonata in C major, Hoboken XVI:7: I. Allegro moderato|Haydn|65|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 169|Piano Sonata in C major, Hoboken XVI:7: II. Allegro moderato|Haydn|141|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 170|Piano Sonata in C major, Hoboken XVI:7: III. Allegro moderato|Haydn|92|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -337,38 +337,38 @@
 186|Piano Sonata in Ab major, Hoboken XVI:43: I. Moderato|Haydn|379|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 187|Piano Sonata in Ab major, Hoboken XVI:43: II. Menuet|Haydn|150|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 188|Piano Sonata in Ab major, Hoboken XVI:43: III. Rondo Presto|Haydn|309|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-478|Possum And Taters|Hunter|179|Maxime Sinclair, Mutopia #2012 (Public Domain); converted
-479|A Child's Wish|Iliev|158|Grigor Iliev, Mutopia #727 (CC BY 3.0); converted
-480|A Breeze From Alabama|Joplin|254|Daniel Škarda, Mutopia #485 (Public Domain); converted
-481|Bethena|Joplin|265|Magnus Lewis-Smith, Mutopia #463 (Public Domain); converted
-482|Elite Syncopations|Joplin|297|Benjamin Bloomfield, Mutopia #1540 (Public Domain); converted
-483|Eugenia|Joplin|183|Jefferson dos Santos Felix, Mutopia #496 (Public Domain); converted
-484|Magnetic Rag|Joplin|762|Kurt Holtrop, Mutopia #441 (Public Domain); converted
-485|Maple Leaf Rag|Joplin|146|Chris Sawer, Mutopia #23 (Public Domain); converted
-486|Original Rags|Joplin|219|Tom Harke, Mutopia #345 (Public Domain); converted
-487|Peacherine Rag|Joplin|135|Antonio Palamà, Mutopia #335 (Public Domain); converted
-488|Pineapple Rag|Joplin|179|Coyau, Mutopia #1899 (Public Domain); converted
-489|Search-Light Rag|Joplin|271|Chris Sawer, Mutopia #275 (Public Domain); converted
-490|Solace|Joplin|248|Magnus Lewis-Smith, Mutopia #482 (Public Domain); converted
-491|Something Doing|Joplin|176|Benjamin Bloomfield, Mutopia #1541 (Public Domain); converted
-492|Sugar Cane|Joplin|175|Daniel Škarda, Mutopia #467 (Public Domain); converted
-493|Sun Flower Slow Drag|Joplin|255|Daniel Škarda, Mutopia #465 (Public Domain); converted
-494|The Easy Winners|Joplin|305|Tom Harke, Mutopia #352 (Public Domain); converted
-495|The Entertainer|Joplin|255|Chris Sawer, Mutopia #263 (Public Domain); converted
-496|The Strenuous Life|Joplin|185|Benjamin Bloomfield, Mutopia #1542 (Public Domain); converted
-497|Wall Street Rag|Joplin|145|Benjamin Bloomfield, Mutopia #1543 (Public Domain); converted
-498|Ladoiska|Kruetzer|50|Martin Usher, Mutopia #678 (Public Domain); converted
-499|Sonatine I - Allegro — O 20, No. 1: 1|Kuhlau|160|Bas Wassink, Mutopia #232 (Public Domain); converted
-500|Sonatine I - Andante — O 20, No. 1: 2|Kuhlau|42|Bas Wassink, Mutopia #233 (Public Domain); converted
-501|Sonatine I - Rondo — O 20, No. 1: 3|Kuhlau|159|Bas Wassink, Mutopia #234 (Public Domain); converted
-502|Flat|Kumar|664|Ramana Kumar, Mutopia #1004 (CC BY-SA 3.0); converted
-503|Jumelle qui joue|Kumar|249|Ramana Kumar, Mutopia #661 (CC BY-SA 2.5); converted
+478|Possum And Taters|Hunter|179|Maxime Sinclair, Mutopia #2012 (Public Domain); converted; velocity normalized
+479|A Child's Wish|Iliev|163|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+480|A Breeze From Alabama|Joplin|244|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+481|Bethena|Joplin|352|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+482|Elite Syncopations|Joplin|193|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted; velocity normalized
+483|Eugenia|Joplin|275|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+484|Magnetic Rag|Joplin|762|Kurt Holtrop, Mutopia #441 (Public Domain); converted; velocity normalized
+485|Maple Leaf Rag|Joplin|163|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+486|Original Rags|Joplin|219|Tom Harke, Mutopia #345 (Public Domain); converted; velocity normalized
+487|Peacherine Rag|Joplin|215|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+488|Pineapple Rag|Joplin|179|Coyau, Mutopia #1899 (Public Domain); converted; velocity normalized
+489|Search-Light Rag|Joplin|271|Chris Sawer, Mutopia #275 (Public Domain); converted; velocity normalized
+490|Solace|Joplin|248|Magnus Lewis-Smith, Mutopia #482 (Public Domain); converted; velocity normalized
+491|Something Doing|Joplin|176|Benjamin Bloomfield, Mutopia #1541 (Public Domain); converted; velocity normalized
+492|Sugar Cane|Joplin|175|Daniel Škarda, Mutopia #467 (Public Domain); converted; velocity normalized
+493|Sun Flower Slow Drag|Joplin|255|Daniel Škarda, Mutopia #465 (Public Domain); converted; velocity normalized
+494|The Easy Winners|Joplin|305|Tom Harke, Mutopia #352 (Public Domain); converted; velocity normalized
+495|The Entertainer|Joplin|255|Chris Sawer, Mutopia #263 (Public Domain); converted; velocity normalized
+496|The Strenuous Life|Joplin|222|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted; velocity normalized
+497|Wall Street Rag|Joplin|264|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+498|Ladoiska|Kruetzer|50|Martin Usher, Mutopia #678 (Public Domain); converted; velocity normalized
+499|Sonatine I - Allegro — O 20, No. 1: 1|Kuhlau|160|Bas Wassink, Mutopia #232 (Public Domain); converted; velocity normalized
+500|Sonatine I - Andante — O 20, No. 1: 2|Kuhlau|42|Bas Wassink, Mutopia #233 (Public Domain); converted; velocity normalized
+501|Sonatine I - Rondo — O 20, No. 1: 3|Kuhlau|159|Bas Wassink, Mutopia #234 (Public Domain); converted; velocity normalized
+502|Flat|Kumar|664|Ramana Kumar, Mutopia #1004 (CC BY-SA 3.0); converted; velocity normalized
+503|Jumelle qui joue|Kumar|250|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 504|Lace|Kumar|179|Ramana Kumar, Mutopia #656 (CC BY-SA 3.0); converted
-505|Lani|Kumar|207|Ramana Kumar, Mutopia #951 (CC BY-SA 3.0); converted
-506|Prelude|Kumar|254|Ramana Kumar, Mutopia #657 (CC BY-SA 3.0); converted
-507|Unfixed|Kumar|79|Ramana Kumar, Mutopia #952 (CC BY-SA 3.0); converted
-508|Valse|Kumar|131|Ramana Kumar, Mutopia #658 (CC BY-SA 2.5); converted
-509|Vase|Kumar|528|Ramana Kumar, Mutopia #1267 (CC BY-SA 3.0); converted
+505|Lani|Kumar|207|Ramana Kumar, Mutopia #951 (CC BY-SA 3.0); converted; velocity normalized
+506|Prelude|Kumar|254|Ramana Kumar, Mutopia #657 (CC BY-SA 3.0); converted; velocity normalized
+507|Unfixed|Kumar|79|Ramana Kumar, Mutopia #952 (CC BY-SA 3.0); converted; velocity normalized
+508|Valse|Kumar|131|Ramana Kumar, Mutopia #658 (CC BY-SA 2.5); converted; velocity normalized
+509|Vase|Kumar|528|Ramana Kumar, Mutopia #1267 (CC BY-SA 3.0); converted; velocity normalized
 189|Reminiscences de Don Juan (Fantasia on Mozart's Don Giovanni)|Liszt|1012|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 190|Love dreams: No. 3|Liszt|249|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 191|Grandes Etudes de Paganini: No. 1|Liszt|289|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -385,11 +385,11 @@
 202|19 Hungarian Rhapsodies: No. 10|Liszt|281|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 203|19 Hungarian Rhapsodies: No. 12|Liszt|524|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 204|19 Hungarian Rhapsodies: No. 15 - Rákóczy March|Liszt|360|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-510|Consolation, S.172 No.1|Liszt|100|Ryan Prince, Mutopia #1654 (CC BY 3.0); converted
-511|Consolation, S.172 No.3|Liszt|245|Ryan Prince, Mutopia #1647 (CC BY 3.0); converted
-512|Consolation, S.172 No.4|Liszt|140|Ryan Prince, Mutopia #1650 (CC BY 3.0); converted
+510|Consolation, S.172 No.1|Liszt|98|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+511|Consolation, S.172 No.3|Liszt|245|Ryan Prince, Mutopia #1647 (CC BY 3.0); converted; velocity normalized
+512|Consolation, S.172 No.4|Liszt|191|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 513|Second Ballade|Liszt|761|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-514|Variations d'automne|Magnenat|144|Stéphane Magnenat, Mutopia #973 (CC BY-SA 3.0); converted
+514|Variations d'automne|Magnenat|145|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 205|Songs without Words Book 1, Op. 19: No. 1|Mendelssohn|169|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 206|Songs without Words Book 1, Op. 19: No. 2|Mendelssohn|170|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 207|Songs without Words Book 1, Op. 19: No. 3|Mendelssohn|140|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -405,11 +405,11 @@
 217|Songs without Words Book 5, Op. 62: No. 3 - Funeral march|Mendelssohn|184|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 218|Songs without Words Book 5, Op. 62: No. 4 - Morning Song|Mendelssohn|76|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 219|Songs without Words Book 5, Op. 62: No. 5 - Venetian Gondola Song|Mendelssohn|158|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-515|Lied Ohne Worte - Opus 102, No. 3 — Op. 102|Mendelssohn|103|Stelios Samelis, Mutopia #589 (Public Domain); converted
-516|Lieder ohne Worte, Op.85 No.1|Mendelssohn|102|Ryan Prince, Mutopia #1744 (Public Domain); converted
-517|Lieder ohne Worte: Venetianisches Gondellied, Op.30 No.6|Mendelssohn|167|Ryan Prince, Mutopia #1741 (Public Domain); converted
-518|Scherzo in E minor — Op. 16, No. 2|Mendelssohn|431|Andrew C. Norman, Mutopia #1653 (Public Domain); converted
-519|La Bayadère - Acte II|Minkus|232|Laurence Sardain, Mutopia #892 (Public Domain); converted
+515|Lied Ohne Worte - Opus 102, No. 3 — Op. 102|Mendelssohn|103|Stelios Samelis, Mutopia #589 (Public Domain); converted; velocity normalized
+516|Lieder ohne Worte, Op.85 No.1|Mendelssohn|102|Ryan Prince, Mutopia #1744 (Public Domain); converted; velocity normalized
+517|Lieder ohne Worte: Venetianisches Gondellied, Op.30 No.6|Mendelssohn|167|Ryan Prince, Mutopia #1741 (Public Domain); converted; velocity normalized
+518|Scherzo in E minor — Op. 16, No. 2|Mendelssohn|145|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+519|La Bayadère - Acte II|Minkus|232|Laurence Sardain, Mutopia #892 (Public Domain); converted; velocity normalized
 220|Étincelles, Op. 36: No. 6|Moszkowski|151|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 221|Sonata No. 8 D major, KV 311: I. Allegro con spirito|Mozart|262|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 222|Sonata No. 8 D major, KV 311: II. Andantino con espressione|Mozart|282|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -433,16 +433,16 @@
 240|Sonata No. 17 Bb major, KV 570: II. Adagio|Mozart|458|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 241|Sonata No. 17 Bb major, KV 570: III. Allegretto|Mozart|201|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 520|Fantasy in D minor — KV 397|Mozart|285|Andrés Necochea, Mutopia #2034 (Public Domain); converted
-521|Fugue fragment Anh. 41 (375g)|Mozart|59|Maurizio Tomasi, Mutopia #447 (Public Domain); converted
-522|Fugue in E-flat Major KV 153/375f|Mozart|146|Maurizio Tomasi, Mutopia #424 (Public Domain); converted
-523|Fugue in G Minor KV 154/385k|Mozart|120|Maurizio Tomasi, Mutopia #425 (Public Domain); converted
-524|Gigue in G Major — KV 574|Mozart|51|Maurizio Tomasi, Mutopia #239 (Public Domain); converted
-525|Marche funebre KV 453a|Mozart|65|Maurizio Tomasi, Mutopia #446 (Public Domain); converted
-526|Piano Sonata in C Major - KV 309 (1st Part)|Mozart|258|Stelios Samelis, Mutopia #1379 (Public Domain); converted
+521|Fugue fragment Anh. 41 (375g)|Mozart|45|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted; velocity normalized
+522|Fugue in E-flat Major KV 153/375f|Mozart|146|Maurizio Tomasi, Mutopia #424 (Public Domain); converted; velocity normalized
+523|Fugue in G Minor KV 154/385k|Mozart|120|Maurizio Tomasi, Mutopia #425 (Public Domain); converted; velocity normalized
+524|Gigue in G Major — KV 574|Mozart|84|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+525|Marche funebre KV 453a|Mozart|65|Maurizio Tomasi, Mutopia #446 (Public Domain); converted; velocity normalized
+526|Piano Sonata in C Major - KV 309 (1st Part)|Mozart|330|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 527|Piano Sonata in C Minor - KV. 457 (1st Movement)|Mozart|266|Will Oram, Mutopia #356 (Public Domain); converted
 528|Piano Sonata in C Minor - KV. 457 (2nd Movement)|Mozart|408|Will Oram, Mutopia #357 (Public Domain); converted
 529|Piano Sonata in C Minor - KV. 457 (3rd Movement)|Mozart|437|Will Oram, Mutopia #358 (Public Domain); converted
-530|Sonata in C major (fragment) — K6 deest|Mozart|39|Maurizio Tomasi, Mutopia #241 (Public Domain); converted
+530|Sonata in C major (fragment) — K6 deest|Mozart|39|Maurizio Tomasi, Mutopia #241 (Public Domain); converted; velocity normalized
 531|Siciliano|Müller|49|Bas Wassink, Mutopia #208 (Public Domain); converted
 242|Pictures at an Exhibition: Promenade - Gnomus|Mussorgsky|211|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 243|Pictures at an Exhibition: Promenade - Il vecchio Castello|Mussorgsky|296|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -453,10 +453,10 @@
 248|Pictures at an Exhibition: Promenade - The Market Place of Limoges - Catacombae - Con mortuis in lingua mortua|Mussorgsky|364|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 249|Pictures at an Exhibition: The Hut on Chicken's Legs (Baba-Yaga) - The Great Gate of Kiev|Mussorgsky|440|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 532|Night on Bald Mountain|Mussorgsky|613|Robert Clausecker, Mutopia #1892 (CC BY 3.0); converted
-533|Fugues on the Magnificat III. 7.|Pachelbel|142|Steve Dunlop, Mutopia #420 (CC BY-SA 4.0); converted
-534|Amaryllis|Pease|171|Stan Sanderson, Mutopia #606 (Public Domain); converted
-535|Gondellied — Op. 4|Pejacsevich|251|Stjepan Brbot, Mutopia #1057 (Public Domain); converted
-536|Rondo|Pleyel|57|Bas Wassink, Mutopia #191 (Public Domain); converted
+533|Fugues on the Magnificat III. 7.|Pachelbel|142|Steve Dunlop, Mutopia #420 (CC BY-SA 4.0); converted; velocity normalized
+534|Amaryllis|Pease|171|Stan Sanderson, Mutopia #606 (Public Domain); converted; velocity normalized
+535|Gondellied — Op. 4|Pejacsevich|251|Stjepan Brbot, Mutopia #1057 (Public Domain); converted; velocity normalized
+536|Rondo|Pleyel|57|Bas Wassink, Mutopia #191 (Public Domain); converted; velocity normalized
 250|Prélude C# minor, Op. 3/2|Rachmaninov|251|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 251|10 Préludes, Op. 23: No. 2|Rachmaninov|192|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 252|10 Préludes, Op. 23: No. 3|Rachmaninov|237|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -471,36 +471,36 @@
 538|Prelude Op. 23, No. 10|Rachmaninov|225|Joshua Nichols, Mutopia #2058 (CC BY-SA 4.0); converted
 539|Prelude Op. 23, No. 4|Rachmaninov|279|Abel Cheung, Mutopia #1993 (CC BY-SA 4.0); converted
 540|Prelude Op. 23, No. 6|Rachmaninov|150|Abel Cheung, Mutopia #1996 (CC BY-SA 4.0); converted
-541|Prelude Op. 23, No. 8|Rachmaninov|130|Glen Larsen, Mutopia #2057 (CC BY-SA 4.0); converted
-542|Prelude Op. 23, No. 9|Rachmaninov|138|Joram Berger, Mutopia #2052 (CC BY-SA 4.0); converted
+541|Prelude Op. 23, No. 8|Rachmaninov|130|Glen Larsen, Mutopia #2057 (CC BY-SA 4.0); converted; velocity normalized
+542|Prelude Op. 23, No. 9|Rachmaninov|138|Joram Berger, Mutopia #2052 (CC BY-SA 4.0); converted; velocity normalized
 260|Jeux d'eau|Ravel|305|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 261|Miroirs: Noctuelles|Ravel|275|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 262|Gaspard de la Nuit: Ondine|Ravel|356|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 263|Gaspard de la Nuit: Le Gibet|Ravel|366|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 264|Gaspard de la Nuit: Scarbo|Ravel|509|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-543|Etude — Op. 11, Nr. 4|Rimsky-Korsakov|173|Thomas Amthor, Mutopia #1600 (CC BY-SA 3.0); converted
-544|Fugue sur le nom de Bach|Rimsky-Korsakov|125|Lespinasse Roman, Mutopia #1271 (Public Domain); converted
-545|Impromptu — Op. 11, Nr. 1|Rimsky-Korsakov|188|Thomas Amthor, Mutopia #1382 (CC BY-SA 3.0); converted
-546|Novellette — Op. 11, Nr. 2|Rimsky-Korsakov|218|Thomas Amthor, Mutopia #1425 (CC BY-SA 3.0); converted
-547|Scherzino — Op. 11, Nr. 3|Rimsky-Korsakov|113|Thomas Amthor, Mutopia #1530 (CC BY-SA 3.0); converted
-548|Celle qui parle trop|Satie|46|Knute Snortum, Mutopia #2025 (CC BY-SA 4.0); converted
-549|Danse maigre|Satie|78|Knute Snortum, Mutopia #2022 (CC BY-SA 4.0); converted
-550|Enfantillages Pittoresques|Satie|231|Frédéric Duperray, Mutopia #2132 (CC BY-SA 4.0); converted
+543|Etude — Op. 11, Nr. 4|Rimsky-Korsakov|99|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+544|Fugue sur le nom de Bach|Rimsky-Korsakov|125|Lespinasse Roman, Mutopia #1271 (Public Domain); converted; velocity normalized
+545|Impromptu — Op. 11, Nr. 1|Rimsky-Korsakov|127|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+546|Novellette — Op. 11, Nr. 2|Rimsky-Korsakov|121|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+547|Scherzino — Op. 11, Nr. 3|Rimsky-Korsakov|58|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+548|Celle qui parle trop|Satie|46|Knute Snortum, Mutopia #2025 (CC BY-SA 4.0); converted; velocity normalized
+549|Danse maigre|Satie|78|Knute Snortum, Mutopia #2022 (CC BY-SA 4.0); converted; velocity normalized
+550|Enfantillages Pittoresques|Satie|213|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 551|Españaña|Satie|77|Knute Snortum, Mutopia #2023 (CC BY-SA 4.0); converted
-552|Gnossienne No. 1|Satie|199|Knute Snortum, Mutopia #2035 (CC BY-SA 4.0); converted
-553|Gnossienne No. 2|Satie|201|Frédéric Duperray, Mutopia #2130 (CC BY-SA 4.0); converted
-554|Gnossienne No. 3|Satie|326|Frédéric Duperray, Mutopia #2131 (CC BY-SA 4.0); converted
+552|Gnossienne No. 1|Satie|190|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+553|Gnossienne No. 2|Satie|97|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+554|Gnossienne No. 3|Satie|144|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 555|Gymnopédie No. 1|Satie|143|Evin Robertson, Mutopia #37 (Public Domain); converted
 556|Gymnopédie No. 2|Satie|197|Evin Robertson, Mutopia #38 (Public Domain); converted
 557|Gymnopédie No. 3|Satie|182|Evin Robertson, Mutopia #39 (Public Domain); converted
-558|Le porteur de grosses pierres|Satie|105|Knute Snortum, Mutopia #2026 (CC BY-SA 4.0); converted
+558|Le porteur de grosses pierres|Satie|105|Knute Snortum, Mutopia #2026 (CC BY-SA 4.0); converted; velocity normalized
 559|Regrets des Enfermés (Janas et Latude)|Satie|117|Knute Snortum, Mutopia #2027 (CC BY-SA 4.0); converted
 560|Sa Taille|Satie|60|Knute Snortum, Mutopia #2021 (CC BY-SA 4.0); converted
-561|Ses Jambes|Satie|43|Knute Snortum, Mutopia #2029 (CC BY-SA 4.0); converted
-562|Son Binocle|Satie|53|Knute Snortum, Mutopia #2020 (CC BY-SA 4.0); converted
-563|Tyrolienne turque|Satie|93|Knute Snortum, Mutopia #2024 (CC BY-SA 4.0); converted
-564|Keyboard Sonata in D Major — K.491|Scarlatti|147|Knute Snortum, Mutopia #2088 (CC BY-SA 4.0); converted
-565|Keyboard Sonata in G Major — K.455|Scarlatti|110|Knute Snortum, Mutopia #2104 (CC BY-SA 4.0); converted
+561|Ses Jambes|Satie|41|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+562|Son Binocle|Satie|57|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+563|Tyrolienne turque|Satie|105|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+564|Keyboard Sonata in D Major — K.491|Scarlatti|173|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+565|Keyboard Sonata in G Major — K.455|Scarlatti|110|Knute Snortum, Mutopia #2104 (CC BY-SA 4.0); converted; velocity normalized
 265|Piano Sonata in D major, D 850, Op. 53: I. Allegro vivace|Schubert|530|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 266|Piano Sonata in D major, D 850, Op. 53: II. Con moto|Schubert|611|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 267|Piano Sonata in D major, D 850, Op. 53: III. Scherzo|Schubert|566|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -530,7 +530,7 @@
 291|Piano Sonata in Bb major, D 960: II. Andante sostenuto|Schubert|514|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 292|Piano Sonata in Bb major, D 960: III. Scherzo - Allegro vivace con delicatezza|Schubert|234|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 293|Piano Sonata in Bb major, D 960: IV. Allegro, ma non troppo|Schubert|483|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-566|Ungarische Melodie — D.817|Schubert|165|Felix Braun, Mutopia #758 (Public Domain); converted
+566|Ungarische Melodie — D.817|Schubert|200|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 294|Abegg Variations, Op. 1: Thema, Var.I, Var.II, Var.III, Finale alla Fantasia|Schumann|372|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 295|Scenes from Childhood, Op. 15: A Tale of Distant Lands|Schumann|83|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 296|Scenes from Childhood, Op. 15: Curious Story|Schumann|58|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -555,53 +555,53 @@
 315|Kreisleriana, Op. 16: No.8|Schumann|234|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 316|Album for the young, Op. 68: The happy Farmer|Schumann|51|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 317|Album for the young, Op. 68: Knecht Ruprecht|Schumann|112|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-567|Album pour la jeunesse - 1.Mélodie — O 68 n°1|Schumann|98|Philippe Hézaine, Mutopia #647 (CC BY-SA 2.5); converted
-568|Album pour la jeunesse - 11.Sicilienne — O 68 n°11|Schumann|125|Philippe Hézaine, Mutopia #783 (CC BY-SA 2.5); converted
-569|Album pour la jeunesse - 13.Mai, cher Mai, ... — O 68 n°13|Schumann|127|Philippe Hézaine, Mutopia #662 (CC BY-SA 2.5); converted
-570|Album pour la jeunesse - 14.Petite Etude — O 68 n°14|Schumann|109|Philippe Hézaine, Mutopia #786 (CC BY-SA 2.5); converted
-571|Album pour la jeunesse - 16.Premier chagrin — O 68 n°16|Schumann|81|Philippe Hézaine, Mutopia #676 (CC BY-SA 2.5); converted
-572|Album pour la jeunesse - 18.Chant des moissonneurs — O 68 n°18|Schumann|62|Philippe Hézaine, Mutopia #663 (CC BY-SA 2.5); converted
-573|Album pour la jeunesse - 2.Marche militaire — O 68 n°2|Schumann|49|Philippe Hézaine, Mutopia #650 (CC BY-SA 2.5); converted
-574|Album pour la jeunesse - 25.Echos du Théâtre — O 68 n°25|Schumann|100|Philippe Hézaine, Mutopia #787 (CC BY-SA 2.5); converted
-575|Album pour la jeunesse - 26. * * * * * — O 68 n°26|Schumann|138|Philippe Hézaine, Mutopia #788 (CC BY-SA 2.5); converted
-576|Album pour la jeunesse - 3.Chanson fredonnée — O 68 n°3|Schumann|97|Philippe Hézaine, Mutopia #651 (CC BY-SA 3.0); converted
-577|Album pour la jeunesse - 32.Sheherazade — O 68 n°32|Schumann|209|Philippe Hézaine, Mutopia #692 (CC BY-SA 2.5); converted
-578|Album pour la jeunesse - 36.Chant de marins italiens — O 68 n°36|Schumann|85|Philippe Hézaine, Mutopia #688 (CC BY-SA 2.5); converted
-579|Album pour la jeunesse - 4.Un choral — O 68 n°4|Schumann|96|Philippe Hézaine, Mutopia #782 (CC BY-SA 2.5); converted
-580|Album pour la jeunesse - 5.Petite pièce — O 68 n°5|Schumann|87|Philippe Hézaine, Mutopia #653 (CC BY-SA 2.5); converted
-581|Album pour la jeunesse - 6.Pauvre orpheline — O 68 n°6|Schumann|101|Philippe Hézaine, Mutopia #687 (CC BY-SA 2.5); converted
-582|Album pour la jeunesse - 7.Chanson du chasseur — O 68 n°7|Schumann|74|Philippe Hézaine, Mutopia #691 (CC BY-SA 3.0); converted
-583|Album pour la jeunesse - 8.Le cavalier sauvage — O 68 n°8|Schumann|40|Philippe Hézaine, Mutopia #655 (CC BY-SA 2.5); converted
-584|Album pour la jeunesse - 9.Chanson populaire — O 68 n°9|Schumann|84|Philippe Hézaine, Mutopia #675 (CC BY-SA 2.5); converted
+567|Album pour la jeunesse - 1.Mélodie — O 68 n°1|Schumann|98|Philippe Hézaine, Mutopia #647 (CC BY-SA 2.5); converted; velocity normalized
+568|Album pour la jeunesse - 11.Sicilienne — O 68 n°11|Schumann|125|Philippe Hézaine, Mutopia #783 (CC BY-SA 2.5); converted; velocity normalized
+569|Album pour la jeunesse - 13.Mai, cher Mai, ... — O 68 n°13|Schumann|127|Philippe Hézaine, Mutopia #662 (CC BY-SA 2.5); converted; velocity normalized
+570|Album pour la jeunesse - 14.Petite Etude — O 68 n°14|Schumann|109|Philippe Hézaine, Mutopia #786 (CC BY-SA 2.5); converted; velocity normalized
+571|Album pour la jeunesse - 16.Premier chagrin — O 68 n°16|Schumann|81|Philippe Hézaine, Mutopia #676 (CC BY-SA 2.5); converted; velocity normalized
+572|Album pour la jeunesse - 18.Chant des moissonneurs — O 68 n°18|Schumann|62|Philippe Hézaine, Mutopia #663 (CC BY-SA 2.5); converted; velocity normalized
+573|Album pour la jeunesse - 2.Marche militaire — O 68 n°2|Schumann|49|Philippe Hézaine, Mutopia #650 (CC BY-SA 2.5); converted; velocity normalized
+574|Album pour la jeunesse - 25.Echos du Théâtre — O 68 n°25|Schumann|100|Philippe Hézaine, Mutopia #787 (CC BY-SA 2.5); converted; velocity normalized
+575|Album pour la jeunesse - 26. * * * * * — O 68 n°26|Schumann|138|Philippe Hézaine, Mutopia #788 (CC BY-SA 2.5); converted; velocity normalized
+576|Album pour la jeunesse - 3.Chanson fredonnée — O 68 n°3|Schumann|97|Philippe Hézaine, Mutopia #651 (CC BY-SA 3.0); converted; velocity normalized
+577|Album pour la jeunesse - 32.Sheherazade — O 68 n°32|Schumann|209|Philippe Hézaine, Mutopia #692 (CC BY-SA 2.5); converted; velocity normalized
+578|Album pour la jeunesse - 36.Chant de marins italiens — O 68 n°36|Schumann|85|Philippe Hézaine, Mutopia #688 (CC BY-SA 2.5); converted; velocity normalized
+579|Album pour la jeunesse - 4.Un choral — O 68 n°4|Schumann|96|Philippe Hézaine, Mutopia #782 (CC BY-SA 2.5); converted; velocity normalized
+580|Album pour la jeunesse - 5.Petite pièce — O 68 n°5|Schumann|87|Philippe Hézaine, Mutopia #653 (CC BY-SA 2.5); converted; velocity normalized
+581|Album pour la jeunesse - 6.Pauvre orpheline — O 68 n°6|Schumann|101|Philippe Hézaine, Mutopia #687 (CC BY-SA 2.5); converted; velocity normalized
+582|Album pour la jeunesse - 7.Chanson du chasseur — O 68 n°7|Schumann|74|Philippe Hézaine, Mutopia #691 (CC BY-SA 3.0); converted; velocity normalized
+583|Album pour la jeunesse - 8.Le cavalier sauvage — O 68 n°8|Schumann|40|Philippe Hézaine, Mutopia #655 (CC BY-SA 2.5); converted; velocity normalized
+584|Album pour la jeunesse - 9.Chanson populaire — O 68 n°9|Schumann|84|Philippe Hézaine, Mutopia #675 (CC BY-SA 2.5); converted; velocity normalized
 585|Romanzen — Op. 28, No. 2|Schumann|124|rune@zedeler.dk, Mutopia #314 (Public Domain); converted
-586|Etude — Op. 2, No. 1|Scriabin|137|Guy D. Lederfein, Mutopia #1029 (Public Domain); converted
-587|Prelude — Op. 59, No. 2|Scriabin|90|Federico Bruni, Mutopia #445 (Public Domain); converted
-588|Prelude — Op. 11|Scriabin|44|Keith OHara, Mutopia #1779 (Public Domain); converted
-589|Préludes opus 16 - 1. — O 16 n°1|Scriabin|188|Philippe Hézaine, Mutopia #759 (CC BY-SA 2.5); converted
-590|Préludes opus 16 - 2. — O 16 n°2|Scriabin|59|Philippe Hézaine, Mutopia #760 (CC BY-SA 2.5); converted
-591|Préludes opus 16 - 3. — O 16 n°3|Scriabin|133|Philippe Hézaine, Mutopia #761 (CC BY-SA 2.5); converted
-592|Préludes opus 16 - 4. — O 16 n°4|Scriabin|51|Philippe Hézaine, Mutopia #762 (CC BY-SA 2.5); converted
-593|Préludes opus 16 - 5. — O 16 n°5|Scriabin|36|Philippe Hézaine, Mutopia #763 (CC BY-SA 2.5); converted
-594|Little Toy Lost|Sidwell|28|Andrew Sidwell, Mutopia #834 (CC BY-SA 2.5); converted
-595|Miniature No.2|Sidwell|78|Andrew Sidwell, Mutopia #910 (CC BY-SA 2.5); converted
+586|Etude — Op. 2, No. 1|Scriabin|178|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+587|Prelude — Op. 59, No. 2|Scriabin|90|Federico Bruni, Mutopia #445 (Public Domain); converted; velocity normalized
+588|Prelude — Op. 11|Scriabin|66|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+589|Préludes opus 16 - 1. — O 16 n°1|Scriabin|188|Philippe Hézaine, Mutopia #759 (CC BY-SA 2.5); converted; velocity normalized
+590|Préludes opus 16 - 2. — O 16 n°2|Scriabin|59|Philippe Hézaine, Mutopia #760 (CC BY-SA 2.5); converted; velocity normalized
+591|Préludes opus 16 - 3. — O 16 n°3|Scriabin|133|Philippe Hézaine, Mutopia #761 (CC BY-SA 2.5); converted; velocity normalized
+592|Préludes opus 16 - 4. — O 16 n°4|Scriabin|51|Philippe Hézaine, Mutopia #762 (CC BY-SA 2.5); converted; velocity normalized
+593|Préludes opus 16 - 5. — O 16 n°5|Scriabin|36|Philippe Hézaine, Mutopia #763 (CC BY-SA 2.5); converted; velocity normalized
+594|Little Toy Lost|Sidwell|28|Andrew Sidwell, Mutopia #834 (CC BY-SA 2.5); converted; velocity normalized
+595|Miniature No.2|Sidwell|78|Andrew Sidwell, Mutopia #910 (CC BY-SA 2.5); converted; velocity normalized
 318|Rustle of spring, Op. 32 No. 3|Sinding|151|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-596|The Harebell|Smallwood|74|John Mamoun, Mutopia #2156 (Public Domain); converted
-597|El Capitan|Sousa|100|Benjamin Bloomfield, Mutopia #600 (Public Domain); converted
-598|Hail to the Spirit of Liberty|Sousa|147|Benjamin Bloomfield, Mutopia #608 (Public Domain); converted
-599|Hands across the Sea|Sousa|143|Benjamin Bloomfield, Mutopia #609 (Public Domain); converted
-600|King Cotton|Sousa|149|Benjamin Bloomfield, Mutopia #634 (Public Domain); converted
-601|The Gladiator|Sousa|195|Benjamin Bloomfield, Mutopia #623 (Public Domain); converted
-602|The Invincible Eagle|Sousa|210|Benjamin Bloomfield, Mutopia #624 (Public Domain); converted
-603|The Liberty Bell March|Sousa|193|Benjamin Bloomfield, Mutopia #625 (Public Domain); converted
-604|The Stars and Stripes Forever|Sousa|214|Benjamin Bloomfield, Mutopia #626 (Public Domain); converted
-605|The Washington Post|Sousa|154|Renato Biolcati Rinaldi, Mutopia #1321 (CC BY-SA 3.0); converted
-606|Transit of Venus March|Sousa|118|George Macon, Mutopia #1410 (Public Domain); converted
-607|La Dorset|Spagnoletti|36|Martin Usher, Mutopia #677 (Public Domain); converted
-608|The Countess of Farnham's Waltz|Spagnoletti|62|Martin Usher, Mutopia #682 (Public Domain); converted
+596|The Harebell|Smallwood|74|John Mamoun, Mutopia #2156 (Public Domain); converted; velocity normalized
+597|El Capitan|Sousa|100|Benjamin Bloomfield, Mutopia #600 (Public Domain); converted; velocity normalized
+598|Hail to the Spirit of Liberty|Sousa|147|Benjamin Bloomfield, Mutopia #608 (Public Domain); converted; velocity normalized
+599|Hands across the Sea|Sousa|143|Benjamin Bloomfield, Mutopia #609 (Public Domain); converted; velocity normalized
+600|King Cotton|Sousa|149|Benjamin Bloomfield, Mutopia #634 (Public Domain); converted; velocity normalized
+601|The Gladiator|Sousa|195|Benjamin Bloomfield, Mutopia #623 (Public Domain); converted; velocity normalized
+602|The Invincible Eagle|Sousa|210|Benjamin Bloomfield, Mutopia #624 (Public Domain); converted; velocity normalized
+603|The Liberty Bell March|Sousa|193|Benjamin Bloomfield, Mutopia #625 (Public Domain); converted; velocity normalized
+604|The Stars and Stripes Forever|Sousa|214|Benjamin Bloomfield, Mutopia #626 (Public Domain); converted; velocity normalized
+605|The Washington Post|Sousa|154|Renato Biolcati Rinaldi, Mutopia #1321 (CC BY-SA 3.0); converted; velocity normalized
+606|Transit of Venus March|Sousa|118|George Macon, Mutopia #1410 (Public Domain); converted; velocity normalized
+607|La Dorset|Spagnoletti|36|Martin Usher, Mutopia #677 (Public Domain); converted; velocity normalized
+608|The Countess of Farnham's Waltz|Spagnoletti|62|Martin Usher, Mutopia #682 (Public Domain); converted; velocity normalized
 609|Prelude in Lydian Mode|Stanchinsky|404|Robert Clausecker, Mutopia #1957 (CC BY 4.0); converted
 610|The Blue Danube Waltz (main theme) — Op. 314|Strauss Jr.|41|Nikos Kouremenos, Mutopia #519 (CC BY-SA 4.0); converted
-611|Thunder and Lightning — Op. 324|Strauss Jr.|195|Stan Sanderson, Mutopia #610 (Public Domain); converted
-612|Les étoiles d'or, No. 1 Valse|Streabbog|97|Masamichi Hosoda, Mutopia #2092 (CC BY-SA 4.0); converted
+611|Thunder and Lightning — Op. 324|Strauss Jr.|195|Stan Sanderson, Mutopia #610 (Public Domain); converted; velocity normalized
+612|Les étoiles d'or, No. 1 Valse|Streabbog|97|Masamichi Hosoda, Mutopia #2092 (CC BY-SA 4.0); converted; velocity normalized
 319|The Seasons, Op. 37a: January - At the Fireside|Tchaikovsky|283|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 320|The Seasons, Op. 37a: February - Carnival|Tchaikovsky|164|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 321|The Seasons, Op. 37a: March - Song of the Lark|Tchaikovsky|144|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -614,87 +614,87 @@
 328|The Seasons, Op. 37a: October - Autumn Song|Tchaikovsky|193|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 329|The Seasons, Op. 37a: November - Troika Ride|Tchaikovsky|179|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 330|December: Christmas|Tchaikovsky|240|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-613|Doumka — Op. 59|Tchaikovsky|575|Vassily Checkin, Mutopia #341 (Public Domain); converted
-614|March of the Wooden Soldiers — Op. 39, No. 5|Tchaikovsky|42|Anonymous, Mutopia #1806 (Public Domain); converted
+613|Doumka — Op. 59|Tchaikovsky|575|Vassily Checkin, Mutopia #341 (Public Domain); converted; velocity normalized
+614|March of the Wooden Soldiers — Op. 39, No. 5|Tchaikovsky|51|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 615|Morning Prayer — Op. 39, No. 1|Tchaikovsky|72|Rem Zolotykh, Mutopia #2032 (Public Domain); converted
-616|Old French Song — Op. 39, No. 16|Tchaikovsky|57|David McNamara, Mutopia #2080 (Public Domain); converted
-617|Traditioner af Swenska Folk-Dansar, 1st part, nr 1|Traditional|45|Erik Sjölund, Mutopia #815 (CC BY 2.5); converted
-618|Traditioner af Swenska Folk-Dansar, 1st part, nr 10|Traditional|45|Erik Sjölund, Mutopia #816 (CC BY 2.5); converted
-619|Traditioner af Swenska Folk-Dansar, 1st part, nr 11|Traditional|60|Erik Sjölund, Mutopia #817 (CC BY 2.5); converted
-620|Traditioner af Swenska Folk-Dansar, 1st part, nr 12|Traditional|38|Erik Sjölund, Mutopia #818 (CC BY 2.5); converted
-621|Traditioner af Swenska Folk-Dansar, 1st part, nr 13|Traditional|31|Erik Sjölund, Mutopia #819 (CC BY 2.5); converted
-622|Traditioner af Swenska Folk-Dansar, 1st part, nr 14|Traditional|31|Erik Sjölund, Mutopia #836 (CC BY 2.5); converted
-623|Traditioner af Swenska Folk-Dansar, 1st part, nr 15|Traditional|59|Erik Sjölund, Mutopia #837 (CC BY 2.5); converted
-624|Traditioner af Swenska Folk-Dansar, 1st part, nr 16|Traditional|38|Erik Sjölund, Mutopia #857 (CC BY 2.5); converted
-625|Traditioner af Swenska Folk-Dansar, 1st part, nr 17|Traditional|60|Erik Sjölund, Mutopia #858 (CC BY 2.5); converted
-626|Traditioner af Swenska Folk-Dansar, 1st part, nr 18|Traditional|20|Erik Sjölund, Mutopia #859 (CC BY 2.5); converted
-627|Traditioner af Swenska Folk-Dansar, 1st part, nr 19|Traditional|60|Erik Sjölund, Mutopia #860 (CC BY 2.5); converted
-628|Traditioner af Swenska Folk-Dansar, 1st part, nr 2|Traditional|60|Erik Sjölund, Mutopia #820 (CC BY 2.5); converted
-629|Traditioner af Swenska Folk-Dansar, 1st part, nr 20|Traditional|31|Erik Sjölund, Mutopia #861 (CC BY 2.5); converted
-630|Traditioner af Swenska Folk-Dansar, 1st part, nr 22|Traditional|62|Erik Sjölund, Mutopia #821 (CC BY 2.5); converted
-631|Traditioner af Swenska Folk-Dansar, 1st part, nr 23|Traditional|67|Erik Sjölund, Mutopia #822 (CC BY 2.5); converted
-632|Traditioner af Swenska Folk-Dansar, 1st part, nr 26|Traditional|31|Erik Sjölund, Mutopia #862 (CC BY 2.5); converted
-633|Traditioner af Swenska Folk-Dansar, 1st part, nr 27|Traditional|38|Erik Sjölund, Mutopia #863 (CC BY 2.5); converted
-634|Traditioner af Swenska Folk-Dansar, 1st part, nr 29|Traditional|25|Erik Sjölund, Mutopia #864 (CC BY 2.5); converted
-635|Traditioner af Swenska Folk-Dansar, 1st part, nr 3|Traditional|52|Erik Sjölund, Mutopia #823 (CC BY 2.5); converted
-636|Traditioner af Swenska Folk-Dansar, 1st part, nr 30|Traditional|31|Erik Sjölund, Mutopia #865 (CC BY 2.5); converted
-637|Traditioner af Swenska Folk-Dansar, 1st part, nr 31|Traditional|95|Erik Sjölund, Mutopia #824 (CC BY 2.5); converted
-638|Traditioner af Swenska Folk-Dansar, 1st part, nr 33|Traditional|83|Erik Sjölund, Mutopia #825 (CC BY 2.5); converted
-639|Traditioner af Swenska Folk-Dansar, 1st part, nr 34|Traditional|31|Erik Sjölund, Mutopia #866 (CC BY 2.5); converted
-640|Traditioner af Swenska Folk-Dansar, 1st part, nr 4|Traditional|60|Erik Sjölund, Mutopia #826 (CC BY 2.5); converted
-641|Traditioner af Swenska Folk-Dansar, 1st part, nr 5|Traditional|38|Erik Sjölund, Mutopia #827 (CC BY 2.5); converted
-642|Traditioner af Swenska Folk-Dansar, 1st part, nr 6|Traditional|31|Erik Sjölund, Mutopia #828 (CC BY 2.5); converted
-643|Traditioner af Swenska Folk-Dansar, 1st part, nr 7|Traditional|38|Erik Sjölund, Mutopia #829 (CC BY 2.5); converted
-644|Traditioner af Swenska Folk-Dansar, 1st part, nr 8|Traditional|60|Erik Sjölund, Mutopia #830 (CC BY 2.5); converted
-645|Traditioner af Swenska Folk-Dansar, 1st part, nr 9|Traditional|70|Erik Sjölund, Mutopia #831 (CC BY 2.5); converted
-646|Traditioner af Swenska Folk-Dansar, 2nd part, nr 15|Traditional|74|Erik Sjölund, Mutopia #832 (CC BY 2.5); converted
-647|Traditioner af Swenska Folk-Dansar, 2nd part, nr 27|Traditional|45|Erik Sjölund, Mutopia #838 (CC BY 2.5); converted
-648|Traditioner af Swenska Folk-Dansar, 2nd part, nr 30|Traditional|88|Erik Sjölund, Mutopia #839 (CC BY 2.5); converted
-649|Traditioner af Swenska Folk-Dansar, 2nd part, nr 31|Traditional|60|Erik Sjölund, Mutopia #840 (CC BY 2.5); converted
-650|Traditioner af Swenska Folk-Dansar, 2nd part, nr 36|Traditional|31|Erik Sjölund, Mutopia #867 (CC BY 2.5); converted
-651|Traditioner af Swenska Folk-Dansar, 3rd part, nr 1|Traditional|52|Erik Sjölund, Mutopia #868 (CC BY 2.5); converted
-652|Traditioner af Swenska Folk-Dansar, 3rd part, nr 11|Traditional|60|Erik Sjölund, Mutopia #869 (CC BY 2.5); converted
-653|Traditioner af Swenska Folk-Dansar, 3rd part, nr 12|Traditional|67|Erik Sjölund, Mutopia #870 (CC BY 2.5); converted
-654|Traditioner af Swenska Folk-Dansar, 3rd part, nr 13|Traditional|28|Erik Sjölund, Mutopia #871 (CC BY 2.5); converted
-655|Traditioner af Swenska Folk-Dansar, 3rd part, nr 14|Traditional|38|Erik Sjölund, Mutopia #841 (CC BY 2.5); converted
-656|Traditioner af Swenska Folk-Dansar, 3rd part, nr 15|Traditional|28|Erik Sjölund, Mutopia #872 (CC BY 2.5); converted
-657|Traditioner af Swenska Folk-Dansar, 3rd part, nr 16|Traditional|31|Erik Sjölund, Mutopia #873 (CC BY 2.5); converted
-658|Traditioner af Swenska Folk-Dansar, 3rd part, nr 17|Traditional|30|Erik Sjölund, Mutopia #874 (CC BY 2.5); converted
-659|Traditioner af Swenska Folk-Dansar, 3rd part, nr 18|Traditional|60|Erik Sjölund, Mutopia #842 (CC BY 2.5); converted
-660|Traditioner af Swenska Folk-Dansar, 3rd part, nr 19|Traditional|30|Erik Sjölund, Mutopia #875 (CC BY 2.5); converted
-661|Traditioner af Swenska Folk-Dansar, 3rd part, nr 2|Traditional|63|Erik Sjölund, Mutopia #843 (CC BY 2.5); converted
-662|Traditioner af Swenska Folk-Dansar, 3rd part, nr 21|Traditional|74|Erik Sjölund, Mutopia #844 (CC BY 2.5); converted
-663|Traditioner af Swenska Folk-Dansar, 3rd part, nr 22|Traditional|74|Erik Sjölund, Mutopia #845 (CC BY 2.5); converted
-664|Traditioner af Swenska Folk-Dansar, 3rd part, nr 23|Traditional|45|Erik Sjölund, Mutopia #846 (CC BY 2.5); converted
-665|Traditioner af Swenska Folk-Dansar, 3rd part, nr 24|Traditional|74|Erik Sjölund, Mutopia #847 (CC BY 2.5); converted
-666|Traditioner af Swenska Folk-Dansar, 3rd part, nr 3|Traditional|66|Erik Sjölund, Mutopia #848 (CC BY 2.5); converted
-667|Traditioner af Swenska Folk-Dansar, 3rd part, nr 34|Traditional|52|Erik Sjölund, Mutopia #876 (CC BY 2.5); converted
-668|Traditioner af Swenska Folk-Dansar, 3rd part, nr 4|Traditional|60|Erik Sjölund, Mutopia #877 (CC BY 2.5); converted
-669|Traditioner af Swenska Folk-Dansar, 3rd part, nr 5|Traditional|37|Erik Sjölund, Mutopia #878 (CC BY 2.5); converted
-670|Traditioner af Swenska Folk-Dansar, 3rd part, nr 6|Traditional|49|Erik Sjölund, Mutopia #879 (CC BY 2.5); converted
-671|Traditioner af Swenska Folk-Dansar, 3rd part, nr 7|Traditional|31|Erik Sjölund, Mutopia #880 (CC BY 2.5); converted
-672|Traditioner af Swenska Folk-Dansar, 3rd part, nr 8|Traditional|57|Erik Sjölund, Mutopia #881 (CC BY 2.5); converted
-673|Traditioner af Swenska Folk-Dansar, 3rd part, nr 9|Traditional|31|Erik Sjölund, Mutopia #882 (CC BY 2.5); converted
+616|Old French Song — Op. 39, No. 16|Tchaikovsky|65|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+617|Traditioner af Swenska Folk-Dansar, 1st part, nr 1|Traditional|45|Erik Sjölund, Mutopia #815 (CC BY 2.5); converted; velocity normalized
+618|Traditioner af Swenska Folk-Dansar, 1st part, nr 10|Traditional|45|Erik Sjölund, Mutopia #816 (CC BY 2.5); converted; velocity normalized
+619|Traditioner af Swenska Folk-Dansar, 1st part, nr 11|Traditional|60|Erik Sjölund, Mutopia #817 (CC BY 2.5); converted; velocity normalized
+620|Traditioner af Swenska Folk-Dansar, 1st part, nr 12|Traditional|38|Erik Sjölund, Mutopia #818 (CC BY 2.5); converted; velocity normalized
+621|Traditioner af Swenska Folk-Dansar, 1st part, nr 13|Traditional|31|Erik Sjölund, Mutopia #819 (CC BY 2.5); converted; velocity normalized
+622|Traditioner af Swenska Folk-Dansar, 1st part, nr 14|Traditional|31|Erik Sjölund, Mutopia #836 (CC BY 2.5); converted; velocity normalized
+623|Traditioner af Swenska Folk-Dansar, 1st part, nr 15|Traditional|59|Erik Sjölund, Mutopia #837 (CC BY 2.5); converted; velocity normalized
+624|Traditioner af Swenska Folk-Dansar, 1st part, nr 16|Traditional|38|Erik Sjölund, Mutopia #857 (CC BY 2.5); converted; velocity normalized
+625|Traditioner af Swenska Folk-Dansar, 1st part, nr 17|Traditional|60|Erik Sjölund, Mutopia #858 (CC BY 2.5); converted; velocity normalized
+626|Traditioner af Swenska Folk-Dansar, 1st part, nr 18|Traditional|20|Erik Sjölund, Mutopia #859 (CC BY 2.5); converted; velocity normalized
+627|Traditioner af Swenska Folk-Dansar, 1st part, nr 19|Traditional|60|Erik Sjölund, Mutopia #860 (CC BY 2.5); converted; velocity normalized
+628|Traditioner af Swenska Folk-Dansar, 1st part, nr 2|Traditional|60|Erik Sjölund, Mutopia #820 (CC BY 2.5); converted; velocity normalized
+629|Traditioner af Swenska Folk-Dansar, 1st part, nr 20|Traditional|31|Erik Sjölund, Mutopia #861 (CC BY 2.5); converted; velocity normalized
+630|Traditioner af Swenska Folk-Dansar, 1st part, nr 22|Traditional|62|Erik Sjölund, Mutopia #821 (CC BY 2.5); converted; velocity normalized
+631|Traditioner af Swenska Folk-Dansar, 1st part, nr 23|Traditional|67|Erik Sjölund, Mutopia #822 (CC BY 2.5); converted; velocity normalized
+632|Traditioner af Swenska Folk-Dansar, 1st part, nr 26|Traditional|31|Erik Sjölund, Mutopia #862 (CC BY 2.5); converted; velocity normalized
+633|Traditioner af Swenska Folk-Dansar, 1st part, nr 27|Traditional|38|Erik Sjölund, Mutopia #863 (CC BY 2.5); converted; velocity normalized
+634|Traditioner af Swenska Folk-Dansar, 1st part, nr 29|Traditional|25|Erik Sjölund, Mutopia #864 (CC BY 2.5); converted; velocity normalized
+635|Traditioner af Swenska Folk-Dansar, 1st part, nr 3|Traditional|52|Erik Sjölund, Mutopia #823 (CC BY 2.5); converted; velocity normalized
+636|Traditioner af Swenska Folk-Dansar, 1st part, nr 30|Traditional|31|Erik Sjölund, Mutopia #865 (CC BY 2.5); converted; velocity normalized
+637|Traditioner af Swenska Folk-Dansar, 1st part, nr 31|Traditional|95|Erik Sjölund, Mutopia #824 (CC BY 2.5); converted; velocity normalized
+638|Traditioner af Swenska Folk-Dansar, 1st part, nr 33|Traditional|83|Erik Sjölund, Mutopia #825 (CC BY 2.5); converted; velocity normalized
+639|Traditioner af Swenska Folk-Dansar, 1st part, nr 34|Traditional|31|Erik Sjölund, Mutopia #866 (CC BY 2.5); converted; velocity normalized
+640|Traditioner af Swenska Folk-Dansar, 1st part, nr 4|Traditional|60|Erik Sjölund, Mutopia #826 (CC BY 2.5); converted; velocity normalized
+641|Traditioner af Swenska Folk-Dansar, 1st part, nr 5|Traditional|38|Erik Sjölund, Mutopia #827 (CC BY 2.5); converted; velocity normalized
+642|Traditioner af Swenska Folk-Dansar, 1st part, nr 6|Traditional|31|Erik Sjölund, Mutopia #828 (CC BY 2.5); converted; velocity normalized
+643|Traditioner af Swenska Folk-Dansar, 1st part, nr 7|Traditional|38|Erik Sjölund, Mutopia #829 (CC BY 2.5); converted; velocity normalized
+644|Traditioner af Swenska Folk-Dansar, 1st part, nr 8|Traditional|60|Erik Sjölund, Mutopia #830 (CC BY 2.5); converted; velocity normalized
+645|Traditioner af Swenska Folk-Dansar, 1st part, nr 9|Traditional|70|Erik Sjölund, Mutopia #831 (CC BY 2.5); converted; velocity normalized
+646|Traditioner af Swenska Folk-Dansar, 2nd part, nr 15|Traditional|74|Erik Sjölund, Mutopia #832 (CC BY 2.5); converted; velocity normalized
+647|Traditioner af Swenska Folk-Dansar, 2nd part, nr 27|Traditional|45|Erik Sjölund, Mutopia #838 (CC BY 2.5); converted; velocity normalized
+648|Traditioner af Swenska Folk-Dansar, 2nd part, nr 30|Traditional|88|Erik Sjölund, Mutopia #839 (CC BY 2.5); converted; velocity normalized
+649|Traditioner af Swenska Folk-Dansar, 2nd part, nr 31|Traditional|60|Erik Sjölund, Mutopia #840 (CC BY 2.5); converted; velocity normalized
+650|Traditioner af Swenska Folk-Dansar, 2nd part, nr 36|Traditional|31|Erik Sjölund, Mutopia #867 (CC BY 2.5); converted; velocity normalized
+651|Traditioner af Swenska Folk-Dansar, 3rd part, nr 1|Traditional|52|Erik Sjölund, Mutopia #868 (CC BY 2.5); converted; velocity normalized
+652|Traditioner af Swenska Folk-Dansar, 3rd part, nr 11|Traditional|60|Erik Sjölund, Mutopia #869 (CC BY 2.5); converted; velocity normalized
+653|Traditioner af Swenska Folk-Dansar, 3rd part, nr 12|Traditional|67|Erik Sjölund, Mutopia #870 (CC BY 2.5); converted; velocity normalized
+654|Traditioner af Swenska Folk-Dansar, 3rd part, nr 13|Traditional|28|Erik Sjölund, Mutopia #871 (CC BY 2.5); converted; velocity normalized
+655|Traditioner af Swenska Folk-Dansar, 3rd part, nr 14|Traditional|38|Erik Sjölund, Mutopia #841 (CC BY 2.5); converted; velocity normalized
+656|Traditioner af Swenska Folk-Dansar, 3rd part, nr 15|Traditional|28|Erik Sjölund, Mutopia #872 (CC BY 2.5); converted; velocity normalized
+657|Traditioner af Swenska Folk-Dansar, 3rd part, nr 16|Traditional|31|Erik Sjölund, Mutopia #873 (CC BY 2.5); converted; velocity normalized
+658|Traditioner af Swenska Folk-Dansar, 3rd part, nr 17|Traditional|30|Erik Sjölund, Mutopia #874 (CC BY 2.5); converted; velocity normalized
+659|Traditioner af Swenska Folk-Dansar, 3rd part, nr 18|Traditional|60|Erik Sjölund, Mutopia #842 (CC BY 2.5); converted; velocity normalized
+660|Traditioner af Swenska Folk-Dansar, 3rd part, nr 19|Traditional|30|Erik Sjölund, Mutopia #875 (CC BY 2.5); converted; velocity normalized
+661|Traditioner af Swenska Folk-Dansar, 3rd part, nr 2|Traditional|63|Erik Sjölund, Mutopia #843 (CC BY 2.5); converted; velocity normalized
+662|Traditioner af Swenska Folk-Dansar, 3rd part, nr 21|Traditional|74|Erik Sjölund, Mutopia #844 (CC BY 2.5); converted; velocity normalized
+663|Traditioner af Swenska Folk-Dansar, 3rd part, nr 22|Traditional|74|Erik Sjölund, Mutopia #845 (CC BY 2.5); converted; velocity normalized
+664|Traditioner af Swenska Folk-Dansar, 3rd part, nr 23|Traditional|45|Erik Sjölund, Mutopia #846 (CC BY 2.5); converted; velocity normalized
+665|Traditioner af Swenska Folk-Dansar, 3rd part, nr 24|Traditional|74|Erik Sjölund, Mutopia #847 (CC BY 2.5); converted; velocity normalized
+666|Traditioner af Swenska Folk-Dansar, 3rd part, nr 3|Traditional|66|Erik Sjölund, Mutopia #848 (CC BY 2.5); converted; velocity normalized
+667|Traditioner af Swenska Folk-Dansar, 3rd part, nr 34|Traditional|52|Erik Sjölund, Mutopia #876 (CC BY 2.5); converted; velocity normalized
+668|Traditioner af Swenska Folk-Dansar, 3rd part, nr 4|Traditional|60|Erik Sjölund, Mutopia #877 (CC BY 2.5); converted; velocity normalized
+669|Traditioner af Swenska Folk-Dansar, 3rd part, nr 5|Traditional|37|Erik Sjölund, Mutopia #878 (CC BY 2.5); converted; velocity normalized
+670|Traditioner af Swenska Folk-Dansar, 3rd part, nr 6|Traditional|49|Erik Sjölund, Mutopia #879 (CC BY 2.5); converted; velocity normalized
+671|Traditioner af Swenska Folk-Dansar, 3rd part, nr 7|Traditional|31|Erik Sjölund, Mutopia #880 (CC BY 2.5); converted; velocity normalized
+672|Traditioner af Swenska Folk-Dansar, 3rd part, nr 8|Traditional|57|Erik Sjölund, Mutopia #881 (CC BY 2.5); converted; velocity normalized
+673|Traditioner af Swenska Folk-Dansar, 3rd part, nr 9|Traditional|31|Erik Sjölund, Mutopia #882 (CC BY 2.5); converted; velocity normalized
 674|The Harlem Rag|Turpin|193|Stan Sanderson, Mutopia #443 (Public Domain); converted
-675|The St. Louis Rag|Turpin|92|Stan Sanderson, Mutopia #369 (Public Domain); converted
-676|La Traviata - N1 Introduzione|Verdi|723|Alberto Corella, Mutopia #1214 (Public Domain); converted
-677|La Traviata - N10 Finale del Atto II|Verdi|167|Alberto Corella, Mutopia #1511 (Public Domain); converted
-678|La Traviata - N11 Coro di zingari|Verdi|337|Alberto Corella, Mutopia #1512 (Public Domain); converted
-679|La Traviata - N12 Coro di mattadori spagnuoli|Verdi|346|Alberto Corella, Mutopia #1513 (Public Domain); converted
-680|La Traviata - N13 Seguito del Finale II|Verdi|1124|Alberto Corella, Mutopia #1514 (Public Domain); converted
-681|La Traviata - N14 Largo del Finale II|Verdi|245|Alberto Corella, Mutopia #1515 (Public Domain); converted
-682|La Traviata - N15 Scena ed Aria|Verdi|544|Alberto Corella, Mutopia #1516 (Public Domain); converted
-683|La Traviata - N16 Coro baccanale|Verdi|165|Alberto Corella, Mutopia #1517 (Public Domain); converted
-684|La Traviata - N17 Scena e duetto|Verdi|1000|Alberto Corella, Mutopia #1518 (Public Domain); converted
-685|La Traviata - N18 Scena finale|Verdi|478|Alberto Corella, Mutopia #1519 (Public Domain); converted
-686|La Traviata - N2 Brindisi|Verdi|290|Alberto Corella, Mutopia #1215 (Public Domain); converted
-687|La Traviata - N3 Valzer e duetto|Verdi|858|Alberto Corella, Mutopia #1216 (Public Domain); converted
-688|La Traviata - N4 Streta dell'introduzione|Verdi|290|Alberto Corella, Mutopia #1217 (Public Domain); converted
-689|La Traviata - N5 Scena ed aria|Verdi|573|Alberto Corella, Mutopia #1218 (Public Domain); converted
-690|La Traviata - N6 Scena ed aria|Verdi|651|Alberto Corella, Mutopia #1399 (Public Domain); converted
-691|La Traviata - N7 Scena e duetto|Verdi|1131|Alberto Corella, Mutopia #1400 (Public Domain); converted
-692|La Traviata - N8 Scena e duettino|Verdi|364|Alberto Corella, Mutopia #1401 (Public Domain); converted
-693|La Traviata - N9 Scena ed aria|Verdi|687|Alberto Corella, Mutopia #1402 (Public Domain); converted
-694|La Traviata - Preludio|Verdi|196|Alberto Corella, Mutopia #1213 (Public Domain); converted
-695|Rondo — Opus 42, No. 1|Wanhal|64|Bas Wassink, Mutopia #192 (Public Domain); converted
-696|Les Lanciers|Yaniewicz|69|Martin Usher, Mutopia #681 (Public Domain); converted
+675|The St. Louis Rag|Turpin|92|Stan Sanderson, Mutopia #369 (Public Domain); converted; velocity normalized
+676|La Traviata - N1 Introduzione|Verdi|723|Alberto Corella, Mutopia #1214 (Public Domain); converted; velocity normalized
+677|La Traviata - N10 Finale del Atto II|Verdi|167|Alberto Corella, Mutopia #1511 (Public Domain); converted; velocity normalized
+678|La Traviata - N11 Coro di zingari|Verdi|337|Alberto Corella, Mutopia #1512 (Public Domain); converted; velocity normalized
+679|La Traviata - N12 Coro di mattadori spagnuoli|Verdi|346|Alberto Corella, Mutopia #1513 (Public Domain); converted; velocity normalized
+680|La Traviata - N13 Seguito del Finale II|Verdi|1124|Alberto Corella, Mutopia #1514 (Public Domain); converted; velocity normalized
+681|La Traviata - N14 Largo del Finale II|Verdi|245|Alberto Corella, Mutopia #1515 (Public Domain); converted; velocity normalized
+682|La Traviata - N15 Scena ed Aria|Verdi|544|Alberto Corella, Mutopia #1516 (Public Domain); converted; velocity normalized
+683|La Traviata - N16 Coro baccanale|Verdi|165|Alberto Corella, Mutopia #1517 (Public Domain); converted; velocity normalized
+684|La Traviata - N17 Scena e duetto|Verdi|1000|Alberto Corella, Mutopia #1518 (Public Domain); converted; velocity normalized
+685|La Traviata - N18 Scena finale|Verdi|478|Alberto Corella, Mutopia #1519 (Public Domain); converted; velocity normalized
+686|La Traviata - N2 Brindisi|Verdi|290|Alberto Corella, Mutopia #1215 (Public Domain); converted; velocity normalized
+687|La Traviata - N3 Valzer e duetto|Verdi|858|Alberto Corella, Mutopia #1216 (Public Domain); converted; velocity normalized
+688|La Traviata - N4 Streta dell'introduzione|Verdi|290|Alberto Corella, Mutopia #1217 (Public Domain); converted; velocity normalized
+689|La Traviata - N5 Scena ed aria|Verdi|573|Alberto Corella, Mutopia #1218 (Public Domain); converted; velocity normalized
+690|La Traviata - N6 Scena ed aria|Verdi|651|Alberto Corella, Mutopia #1399 (Public Domain); converted; velocity normalized
+691|La Traviata - N7 Scena e duetto|Verdi|1131|Alberto Corella, Mutopia #1400 (Public Domain); converted; velocity normalized
+692|La Traviata - N8 Scena e duettino|Verdi|364|Alberto Corella, Mutopia #1401 (Public Domain); converted; velocity normalized
+693|La Traviata - N9 Scena ed aria|Verdi|687|Alberto Corella, Mutopia #1402 (Public Domain); converted; velocity normalized
+694|La Traviata - Preludio|Verdi|196|Alberto Corella, Mutopia #1213 (Public Domain); converted; velocity normalized
+695|Rondo — Opus 42, No. 1|Wanhal|64|Bas Wassink, Mutopia #192 (Public Domain); converted; velocity normalized
+696|Les Lanciers|Yaniewicz|69|Martin Usher, Mutopia #681 (Public Domain); converted; velocity normalized

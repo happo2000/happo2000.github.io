@@ -4,6 +4,13 @@ Song files for the piano in the Airship Piano VRChat world. The world downloads 
 the songs in `songs/` from this site. They are generated from MIDI files and aren't meant to be
 edited by hand: change the source list in the world project and rebuild.
 
+## Velocity normalization
+
+Performances with an average note-on velocity of 85 or higher are attenuated uniformly toward an
+average of 70, with a maximum of 100, rounding to MIDI integers. This preserves their
+relative dynamics, duration and pedal events. The index marks each affected performance as
+velocity normalized. The original source MIDI files are retained in the project.
+
 ## Licence and credits
 
 ### Classical pieces (piano-midi.de)
@@ -35,9 +42,8 @@ public domain; CC BY and CC BY-SA conversions are distributed under their origin
 
 ### GiantMIDI-Piano
 
-Slot 513, Liszt's Ballade No. 2 in B minor, S.171, is sourced from the [GiantMIDI-Piano](https://github.com/bytedance/GiantMIDI-Piano)
-v1.2 dataset by **Qiuqiang Kong, Bochen Li, Jitong Chen and Yuxuan Wang** ([paper](https://arxiv.org/abs/2010.07061)).
-The source MIDI is `Liszt, Franz, Ballade No.2, S.171, 4bRTrDbPw8s.mid` and references
-[this recording](https://www.youtube.com/watch?v=4bRTrDbPw8s). The MIDI transcription is licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The song file is an adaptation converted
-to the world's compact note format and is distributed under the same licence.
+Performances from the [GiantMIDI-Piano](https://github.com/bytedance/GiantMIDI-Piano) v1.2 dataset by
+**Qiuqiang Kong, Bochen Li, Jitong Chen and Yuxuan Wang** ([paper](https://arxiv.org/abs/2010.07061))
+are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The song files are
+adaptations converted to the world's compact note format, with individual pieces extracted from
+collections where applicable. See [the per-song source and modification credits](giantmidi-credits.md).
