@@ -385,7 +385,7 @@
 510|Consolation, S.172 No.1|Liszt|100|Ryan Prince, Mutopia #1654 (CC BY 3.0); converted
 511|Consolation, S.172 No.3|Liszt|245|Ryan Prince, Mutopia #1647 (CC BY 3.0); converted
 512|Consolation, S.172 No.4|Liszt|140|Ryan Prince, Mutopia #1650 (CC BY 3.0); converted
-513|Second Ballade|Liszt|1396|Vassily Checkin, Mutopia #236 (Public Domain); converted
+513|Second Ballade|Liszt|831|Vassily Checkin, Mutopia #236 (Public Domain); tempo adapted and converted
 514|Variations d'automne|Magnenat|144|Stéphane Magnenat, Mutopia #973 (CC BY-SA 3.0); converted
 205|Songs without Words Book 1, Op. 19: No. 1|Mendelssohn|169|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 206|Songs without Words Book 1, Op. 19: No. 2|Mendelssohn|170|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
