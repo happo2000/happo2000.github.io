@@ -40,6 +40,9 @@
 370|Polonaise in F major — BWV Anh. 117b|Bach|50|Steven McDougall, Mutopia #1015 (Public Domain); converted; velocity normalized
 371|Polonaise in G minor — BWV Anh. 119|Bach|50|Steven McDougall, Mutopia #1016 (Public Domain); converted; velocity normalized
 17|Islamej (Oriental fantasia)|Balakirew|497|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
+706|By the Still Waters, Op. 114|Beach|184|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+718|Ballade, Op. 6|Beach|522|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+776|Nocturne, Op. 107|Beach|226|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 18|Sonata No. 5 C minor, Op. 10/1: I. Allegro molto e con brio|Beethoven|394|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 19|Sonata No. 5 C minor, Op. 10/1: II. Adagio molto|Beethoven|394|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 20|Sonata No. 5 C minor, Op. 10/1: III. Prestissimo|Beethoven|219|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -104,6 +107,9 @@
 50|Petite Suite: Réverie|Borodin|97|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 51|Petite Suite: Serenade|Borodin|115|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 52|Petite Suite: Nocturne|Borodin|125|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
+713|Elegy, Op. 46|Bortkiewicz|280|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+719|Minuit, Op. 5|Bortkiewicz|596|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+794|Ballade, Op. 42|Bortkiewicz|434|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 53|Sonata C major, Op. 1: I. Allegro|Brahms|692|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 54|Sonata C major, Op. 1: II. Andante|Brahms|284|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 55|Sonata C major, Op. 1: III. Scherzo|Brahms|384|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -166,6 +172,9 @@
 697|My Lucky Stars (2026)|Cameron Lee Simpson|295|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 698|Threading The Needle (2026)|Cameron Lee Simpson|252|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 699|Mosquito Rag (2022)|Cameron Lee Simpson|151|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+710|L’Ondine, Op. 101|Chaminade|208|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+777|Valse d’automne, Op. 169|Chaminade|194|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+778|Nocturne, Op. 165|Chaminade|269|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 72|5 Mazurkas, Op. 7: No. 1|Chopin|138|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 73|5 Mazurkas, Op. 7: No. 2|Chopin|161|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 74|Etudes, Op. 10: No. 1|Chopin|114|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -227,6 +236,20 @@
 434|Trois Nouvelles Etudes, No. 1 F Minor — B.130|Chopin|163|Romain Behar, Mutopia #1895 (Public Domain); converted; velocity normalized
 435|Valse Op. 64, No. 1 ('Minute Waltz')|Chopin|92|Magnus Lewis-Smith, Mutopia #483 (Public Domain); converted; velocity normalized
 436|Walzer h-moll — Op. 69, No. 2|Chopin|174|Roland Goretzki, Mutopia #511 (Public Domain); converted
+702|Berceuse, Op. 57|Chopin|224|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+703|Nocturne in C-sharp minor, B.49|Chopin|256|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+714|Ballade No. 2, Op. 38|Chopin|428|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+715|Ballade No. 3, Op. 47|Chopin|422|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+716|Barcarolle, Op. 60|Chopin|519|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+770|Waltz in A minor, B.150|Chopin|140|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+771|Fantaisie, Op. 49|Chopin|774|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+772|Polonaise-fantaisie, Op. 61|Chopin|730|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+773|Waltz in A-flat major, Op. 42|Chopin|223|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+753|Romance, Op. 11 No. 1|Clara Schumann|184|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+754|Romance, Op. 11 No. 2|Clara Schumann|315|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+755|Romance, Op. 11 No. 3|Clara Schumann|278|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+779|Impromptu in E major|Clara Schumann|139|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+780|Romance variée, Op. 3|Clara Schumann|568|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 120|Sonatina Op. 36 No. 1: I. Spiritoso|Clementi|92|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 121|Sonatina Op. 36 No. 1: II. Andante|Clementi|73|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 122|Sonatina Op. 36 No. 1: III. Vivace|Clementi|58|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -287,14 +310,49 @@
 467|Deuxième Arabesque — L66 No.2|Debussy|220|Knute Snortum, Mutopia #1994 (CC BY-SA 4.0); converted; velocity normalized
 468|Prélude 4: Les sons et les parfums tournent dans l'air du soir — CD 125; L.117|Debussy|132|Knute Snortum, Mutopia #2002 (CC BY-SA 4.0); converted
 469|Première Arabesque — L66 No.1|Debussy|258|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+700|Rêverie|Debussy|259|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+701|La plus que lente|Debussy|218|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+717|Ballade|Debussy|427|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+720|Images, Book II: No. 3 – Poissons d’or|Debussy|229|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+725|Images, Book I: No. 1 – Reflets dans l’eau|Debussy|269|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+726|Images, Book I: No. 2 – Hommage à Rameau|Debussy|409|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+727|Images, Book I: No. 3 – Mouvement|Debussy|172|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+728|Estampes: No. 1 – Pagodes|Debussy|298|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+729|Estampes: No. 2 – La soirée dans Grenade|Debussy|346|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+730|Estampes: No. 3 – Jardins sous la pluie|Debussy|198|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+756|Nocturne|Debussy|362|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+757|Valse romantique|Debussy|175|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+758|D’un cahier d’esquisses|Debussy|309|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+759|L’Isle joyeuse|Debussy|335|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+760|Berceuse héroïque|Debussy|225|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 470|Enchanted Island|Doonan|154|Stephen Charles Doonan, Mutopia #536 (CC BY-SA 2.5); converted; velocity normalized
+745|Humoresques, Op. 101: No. 1|Dvořák|142|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+746|Humoresques, Op. 101: No. 2|Dvořák|136|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+747|Humoresques, Op. 101: No. 3|Dvořák|240|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+748|Humoresques, Op. 101: No. 4|Dvořák|153|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+749|Humoresques, Op. 101: No. 5|Dvořák|156|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+750|Humoresques, Op. 101: No. 6|Dvořák|195|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+751|Humoresques, Op. 101: No. 7|Dvořák|150|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+752|Humoresques, Op. 101: No. 8|Dvořák|161|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+795|Dumka, Op. 35|Dvořák|418|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+704|Barcarolle No. 1, Op. 26|Fauré|247|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+705|Nocturne No. 6, Op. 63|Fauré|473|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+765|Nocturne No. 4, Op. 36|Fauré|449|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+766|Nocturne No. 5, Op. 37|Fauré|505|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+767|Barcarolle No. 3, Op. 42|Fauré|440|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+768|Barcarolle No. 4, Op. 44|Fauré|225|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+769|Ballade, Op. 19|Fauré|874|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 471|Nocturne — H.37|Field|259|Alex Schreiber, Mutopia #2137 (CC BY-SA 4.0); converted; velocity normalized
+796|Nocturne in E minor, H.46|Field|210|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 147|53 Studies on Études on Frédéric Chopin: No. 1|Godowsky|93|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 148|Transcription Albéniz: Tango|Godowsky|158|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 472|The Dying Swan — Op. 100|Gottschalk|227|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 149|Danzas españolas: No. 2 - Oriental|Granados|209|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 150|Danzas españolas: No. 3 - Zarabanda|Granados|191|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 151|Danzas españolas: No. 4 - Villanesca|Granados|284|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
+744|Valses poéticos (complete suite)|Granados|859|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); complete performance extracted and converted
+798|Carezza, Op. 38|Granados|362|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+799|El pelele|Granados|244|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 152|Lyric Pieces Book I, Op. 12: No. 2 - Valse|Grieg|110|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 153|Lyric Pieces Book I, Op. 12: No. 3 - Watchman's song|Grieg|148|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 154|Lyric Pieces Book I, Op. 12: No. 4 - Fairy Dance|Grieg|56|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -315,6 +373,7 @@
 474|Ases Tod — O 46, No. 2|Grieg|218|Deborah Lowrey, Mutopia #246 (Public Domain); converted; velocity normalized
 475|In the Hall of the Mountain King — Op. 46, No. 4|Grieg|147|Coyau, Mutopia #1888 (Public Domain); converted
 476|Lualåt (The Mountaineer's Song) — Op. 73, No. 7|Grieg|284|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+791|Ballade, Op. 24|Grieg|1149|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 477|Sonatina in B-flat Major — HWV 585|Handel|47|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 168|Piano Sonata in C major, Hoboken XVI:7: I. Allegro moderato|Haydn|65|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 169|Piano Sonata in C major, Hoboken XVI:7: II. Allegro moderato|Haydn|141|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -357,6 +416,11 @@
 495|The Entertainer|Joplin|255|Chris Sawer, Mutopia #263 (Public Domain); converted; velocity normalized
 496|The Strenuous Life|Joplin|222|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted; velocity normalized
 497|Wall Street Rag|Joplin|264|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+712|Pleasant Moments|Joplin|200|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+782|Heliotrope Bouquet (with Louis Chauvin)|Joplin|284|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+783|Euphonic Sounds|Joplin|236|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+784|The Cascades|Joplin|218|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+785|Weeping Willow|Joplin|256|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 498|Ladoiska|Kruetzer|50|Martin Usher, Mutopia #678 (Public Domain); converted; velocity normalized
 499|Sonatine I - Allegro — O 20, No. 1: 1|Kuhlau|160|Bas Wassink, Mutopia #232 (Public Domain); converted; velocity normalized
 500|Sonatine I - Andante — O 20, No. 1: 2|Kuhlau|42|Bas Wassink, Mutopia #233 (Public Domain); converted; velocity normalized
@@ -389,7 +453,27 @@
 511|Consolation, S.172 No.3|Liszt|245|Ryan Prince, Mutopia #1647 (CC BY 3.0); converted; velocity normalized
 512|Consolation, S.172 No.4|Liszt|191|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 513|Second Ballade|Liszt|761|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+731|Années de pèlerinage I, S.160: No. 1 – Chapelle de Guillaume Tell|Liszt|356|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+732|Années de pèlerinage I, S.160: No. 2 – Au lac de Wallenstadt|Liszt|177|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+733|Années de pèlerinage I, S.160: No. 3 – Pastorale|Liszt|104|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+734|Années de pèlerinage I, S.160: No. 4 – Au bord d’une source|Liszt|235|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+735|Années de pèlerinage I, S.160: No. 5 – Orage|Liszt|262|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+736|Années de pèlerinage I, S.160: No. 6 – Vallée d’Obermann|Liszt|791|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+737|Années de pèlerinage I, S.160: No. 7 – Eglogue|Liszt|227|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+738|Années de pèlerinage I, S.160: No. 8 – Le mal du pays|Liszt|355|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+739|Années de pèlerinage I, S.160: No. 9 – Les cloches de Genève|Liszt|360|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+740|Venezia e Napoli, S.162: No. 1 – Gondoliera|Liszt|258|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+741|Venezia e Napoli, S.162: No. 2 – Canzone|Liszt|181|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+742|Venezia e Napoli, S.162: No. 3 – Tarantella|Liszt|526|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+743|Un sospiro, S.144 No. 3|Liszt|356|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+789|En rêve, S.207|Liszt|144|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+790|Wiegenlied, S.198|Liszt|242|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+811|Piano Sonata in B minor, S.178|Liszt|1917|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); complete performance extracted and converted
+707|Barcarolle, Op. 44|Lyadov|326|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+708|Serenade, Op. 16|MacDowell|238|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 514|Variations d'automne|Magnenat|145|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+792|Sonata-Idyll, Op. 56|Medtner|733|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+793|Sonata-Ballade, Op. 27|Medtner|1254|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 205|Songs without Words Book 1, Op. 19: No. 1|Mendelssohn|169|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 206|Songs without Words Book 1, Op. 19: No. 2|Mendelssohn|170|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 207|Songs without Words Book 1, Op. 19: No. 3|Mendelssohn|140|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -409,6 +493,8 @@
 516|Lieder ohne Worte, Op.85 No.1|Mendelssohn|102|Ryan Prince, Mutopia #1744 (Public Domain); converted; velocity normalized
 517|Lieder ohne Worte: Venetianisches Gondellied, Op.30 No.6|Mendelssohn|167|Ryan Prince, Mutopia #1741 (Public Domain); converted; velocity normalized
 518|Scherzo in E minor — Op. 16, No. 2|Mendelssohn|145|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+800|The Last Rose of Summer, Op. 15|Mendelssohn|416|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+801|Variations sérieuses, Op. 54|Mendelssohn|747|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 519|La Bayadère - Acte II|Minkus|232|Laurence Sardain, Mutopia #892 (Public Domain); converted; velocity normalized
 220|Étincelles, Op. 36: No. 6|Moszkowski|151|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 221|Sonata No. 8 D major, KV 311: I. Allegro con spirito|Mozart|262|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -454,6 +540,11 @@
 249|Pictures at an Exhibition: The Hut on Chicken's Legs (Baba-Yaga) - The Great Gate of Kiev|Mussorgsky|440|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 532|Night on Bald Mountain|Mussorgsky|613|Robert Clausecker, Mutopia #1892 (CC BY 3.0); converted
 533|Fugues on the Magnificat III. 7.|Pachelbel|142|Steve Dunlop, Mutopia #420 (CC BY-SA 4.0); converted; velocity normalized
+709|Berceuse|Palmgren|220|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+781|Aria|Palmgren|169|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+808|Nocturne in Three Scenes, Op. 72: No. 1 – Stars twinkling|Palmgren|174|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+809|Nocturne in Three Scenes, Op. 72: No. 2 – Song of the night|Palmgren|174|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+810|Nocturne in Three Scenes, Op. 72: No. 3 – Twilight|Palmgren|202|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 534|Amaryllis|Pease|171|Stan Sanderson, Mutopia #606 (Public Domain); converted; velocity normalized
 535|Gondellied — Op. 4|Pejacsevich|251|Stjepan Brbot, Mutopia #1057 (Public Domain); converted; velocity normalized
 536|Rondo|Pleyel|57|Bas Wassink, Mutopia #191 (Public Domain); converted; velocity normalized
@@ -473,11 +564,28 @@
 540|Prelude Op. 23, No. 6|Rachmaninov|150|Abel Cheung, Mutopia #1996 (CC BY-SA 4.0); converted
 541|Prelude Op. 23, No. 8|Rachmaninov|130|Glen Larsen, Mutopia #2057 (CC BY-SA 4.0); converted; velocity normalized
 542|Prelude Op. 23, No. 9|Rachmaninov|138|Joram Berger, Mutopia #2052 (CC BY-SA 4.0); converted; velocity normalized
+786|Polka de W.R.|Rachmaninov|239|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+787|Fragments|Rachmaninov|112|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+788|Prelude in F major|Rachmaninov|215|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 260|Jeux d'eau|Ravel|305|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 261|Miroirs: Noctuelles|Ravel|275|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 262|Gaspard de la Nuit: Ondine|Ravel|356|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 263|Gaspard de la Nuit: Le Gibet|Ravel|366|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 264|Gaspard de la Nuit: Scarbo|Ravel|509|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
+721|Miroirs: No. 2 – Oiseaux tristes|Ravel|230|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+722|Miroirs: No. 3 – Une barque sur l’océan|Ravel|438|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+723|Miroirs: No. 4 – Alborada del gracioso|Ravel|395|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+724|Miroirs: No. 5 – La vallée des cloches|Ravel|339|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+761|Menuet sur le nom d’Haydn|Ravel|130|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+762|Menuet antique|Ravel|366|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+763|Menuet in C-sharp minor|Ravel|52|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+764|Valses nobles et sentimentales (complete suite)|Ravel|913|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+802|Le tombeau de Couperin: No. 1 – Prélude|Ravel|199|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+803|Le tombeau de Couperin: No. 2 – Fugue|Ravel|225|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+804|Le tombeau de Couperin: No. 3 – Forlane|Ravel|408|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+805|Le tombeau de Couperin: No. 4 – Rigaudon|Ravel|186|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+806|Le tombeau de Couperin: No. 5 – Menuet|Ravel|317|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+807|Le tombeau de Couperin: No. 6 – Toccata|Ravel|223|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 543|Etude — Op. 11, Nr. 4|Rimsky-Korsakov|99|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 544|Fugue sur le nom de Bach|Rimsky-Korsakov|125|Lespinasse Roman, Mutopia #1271 (Public Domain); converted; velocity normalized
 545|Impromptu — Op. 11, Nr. 1|Rimsky-Korsakov|127|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
@@ -499,6 +607,9 @@
 561|Ses Jambes|Satie|41|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 562|Son Binocle|Satie|57|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 563|Tyrolienne turque|Satie|105|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+711|Je te veux|Satie|260|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+774|Poudre d’or|Satie|280|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+775|Nocturne No. 4|Satie|124|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 564|Keyboard Sonata in D Major — K.491|Scarlatti|173|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 565|Keyboard Sonata in G Major — K.455|Scarlatti|110|Knute Snortum, Mutopia #2104 (CC BY-SA 4.0); converted; velocity normalized
 265|Piano Sonata in D major, D 850, Op. 53: I. Allegro vivace|Schubert|530|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -618,6 +729,7 @@
 614|March of the Wooden Soldiers — Op. 39, No. 5|Tchaikovsky|51|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 615|Morning Prayer — Op. 39, No. 1|Tchaikovsky|72|Rem Zolotykh, Mutopia #2032 (Public Domain); converted
 616|Old French Song — Op. 39, No. 16|Tchaikovsky|65|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
+797|Moment lyrique|Tchaikovsky|189|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 617|Traditioner af Swenska Folk-Dansar, 1st part, nr 1|Traditional|45|Erik Sjölund, Mutopia #815 (CC BY 2.5); converted; velocity normalized
 618|Traditioner af Swenska Folk-Dansar, 1st part, nr 10|Traditional|45|Erik Sjölund, Mutopia #816 (CC BY 2.5); converted; velocity normalized
 619|Traditioner af Swenska Folk-Dansar, 1st part, nr 11|Traditional|60|Erik Sjölund, Mutopia #817 (CC BY 2.5); converted; velocity normalized
