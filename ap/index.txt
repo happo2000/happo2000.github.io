@@ -172,6 +172,8 @@
 697|My Lucky Stars (2026)|Cameron Lee Simpson|295|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 698|Threading The Needle (2026)|Cameron Lee Simpson|252|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 699|Mosquito Rag (2022)|Cameron Lee Simpson|151|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+812|Ramen Noodle Rag (2024)|Cameron Lee Simpson|241|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+813|Right On Time (2022)|Cameron Lee Simpson|203|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 710|L’Ondine, Op. 101|Chaminade|208|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 777|Valse d’automne, Op. 169|Chaminade|194|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 778|Nocturne, Op. 165|Chaminade|269|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
