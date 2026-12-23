@@ -27,8 +27,9 @@ The compositions themselves are in the public domain.
 Stingray Stew, Root Canal Rag, Black Cobra Rag, Kutlery Katastrophe, Comedic Simplicity,
 Dainlee's Rag, The Night Creeper, Melancholy Memoirs, Honey Bun Blues, Skibidi Brainrot, Dallas,
 Sweet Violets, Summer Mood, Serendipitous Syncopations, Placid Pleasantries, U-Phonic,
-Snowday!, My Lucky Stars, Threading The Needle, Mosquito Rag, Ramen Noodle Rag and
-Right On Time are composed by **Cameron Lee Simpson** and licensed under
+Snowday!, My Lucky Stars, Threading The Needle, Mosquito Rag, Ramen Noodle Rag,
+Right On Time, Jolly Follies, Mid-West Blues, Oreo Blues, Flowering Rag,
+Five Dollar Fox-Trot and Amulet Rag are composed by **Cameron Lee Simpson** and licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The files here are adaptations:
 they were converted from his MIDI files to the same note format. They are distributed under the
 same licence, CC BY-SA 4.0.
