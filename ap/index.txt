@@ -180,6 +180,9 @@
 817|Flowering Rag (2025)|Cameron Lee Simpson|245|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 818|Five Dollar Fox-Trot (2018)|Cameron Lee Simpson|310|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 819|Amulet Rag (2025)|Cameron Lee Simpson|188|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+820|Gosh Darn Vase (2021)|Cameron Lee Simpson|180|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+821|Xtra Baggage (2026)|Cameron Lee Simpson|263|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+822|Yippee (2024)|Cameron Lee Simpson|189|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 710|L’Ondine, Op. 101|Chaminade|208|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 777|Valse d’automne, Op. 169|Chaminade|194|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 778|Nocturne, Op. 165|Chaminade|269|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
