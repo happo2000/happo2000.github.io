@@ -417,29 +417,6 @@
 188|Piano Sonata in Ab major, Hoboken XVI:43: III. Rondo Presto|Haydn|309|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 478|Possum And Taters|Hunter|179|Maxime Sinclair, Mutopia #2012 (Public Domain); converted; velocity normalized
 479|A Child's Wish|Iliev|163|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-480|A Breeze From Alabama|Joplin|244|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-481|Bethena|Joplin|352|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-482|Elite Syncopations|Joplin|193|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted; velocity normalized
-483|Eugenia|Joplin|275|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-484|Magnetic Rag|Joplin|762|Kurt Holtrop, Mutopia #441 (Public Domain); converted; velocity normalized
-485|Maple Leaf Rag|Joplin|163|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-486|Original Rags|Joplin|219|Tom Harke, Mutopia #345 (Public Domain); converted; velocity normalized
-487|Peacherine Rag|Joplin|215|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-488|Pineapple Rag|Joplin|179|Coyau, Mutopia #1899 (Public Domain); converted; velocity normalized
-489|Search-Light Rag|Joplin|271|Chris Sawer, Mutopia #275 (Public Domain); converted; velocity normalized
-490|Solace|Joplin|248|Magnus Lewis-Smith, Mutopia #482 (Public Domain); converted; velocity normalized
-491|Something Doing|Joplin|176|Benjamin Bloomfield, Mutopia #1541 (Public Domain); converted; velocity normalized
-492|Sugar Cane|Joplin|175|Daniel Škarda, Mutopia #467 (Public Domain); converted; velocity normalized
-493|Sun Flower Slow Drag|Joplin|255|Daniel Škarda, Mutopia #465 (Public Domain); converted; velocity normalized
-494|The Easy Winners|Joplin|305|Tom Harke, Mutopia #352 (Public Domain); converted; velocity normalized
-495|The Entertainer|Joplin|255|Chris Sawer, Mutopia #263 (Public Domain); converted; velocity normalized
-496|The Strenuous Life|Joplin|222|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted; velocity normalized
-497|Wall Street Rag|Joplin|264|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-712|Pleasant Moments|Joplin|200|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-782|Heliotrope Bouquet (with Louis Chauvin)|Joplin|284|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-783|Euphonic Sounds|Joplin|236|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-784|The Cascades|Joplin|218|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
-785|Weeping Willow|Joplin|256|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 498|Ladoiska|Kruetzer|50|Martin Usher, Mutopia #678 (Public Domain); converted; velocity normalized
 499|Sonatine I - Allegro — O 20, No. 1: 1|Kuhlau|160|Bas Wassink, Mutopia #232 (Public Domain); converted; velocity normalized
 500|Sonatine I - Andante — O 20, No. 1: 2|Kuhlau|42|Bas Wassink, Mutopia #233 (Public Domain); converted; velocity normalized
