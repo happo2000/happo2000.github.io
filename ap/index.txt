@@ -417,6 +417,13 @@
 188|Piano Sonata in Ab major, Hoboken XVI:43: III. Rondo Presto|Haydn|309|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 478|Possum And Taters|Hunter|179|Maxime Sinclair, Mutopia #2012 (Public Domain); converted; velocity normalized
 479|A Child's Wish|Iliev|163|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+485|Maple Leaf Rag|Joplin|261|Airship Piano MIDI from the 1899 score, IMSLP 270188 / 05444 (public-domain score)
+494|The Easy Winners|Joplin|288|Airship Piano MIDI from the 1901 score, IMSLP 05448 (public-domain score)
+495|The Entertainer|Joplin|288|Airship Piano MIDI from the 1902 score, IMSLP 02607 / 05451 (public-domain score)
+497|Wall Street Rag|Joplin|267|Airship Piano MIDI from the 1909 score, Wikimedia Commons (public-domain score)
+784|The Cascades|Joplin|250|Airship Piano MIDI from the 1904 score, IMSLP 64693 / 05460 (public-domain score)
+831|The Nonpareil|Joplin|250|Airship Piano MIDI from the 1907 score, IMSLP 05464 (public-domain score)
+832|Gladiolus Rag|Joplin|282|Airship Piano MIDI from the 1907 score, Library of Congress 200033259 (public-domain score)
 498|Ladoiska|Kruetzer|50|Martin Usher, Mutopia #678 (Public Domain); converted; velocity normalized
 499|Sonatine I - Allegro — O 20, No. 1: 1|Kuhlau|160|Bas Wassink, Mutopia #232 (Public Domain); converted; velocity normalized
 500|Sonatine I - Andante — O 20, No. 1: 2|Kuhlau|42|Bas Wassink, Mutopia #233 (Public Domain); converted; velocity normalized
