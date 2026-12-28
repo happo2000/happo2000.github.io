@@ -191,6 +191,18 @@
 828|Hospitality Blues (2022)|Cameron Lee Simpson|600|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 829|Hedge Trimmers (2026)|Cameron Lee Simpson|321|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 830|Black Walnut Rag (2026)|Cameron Lee Simpson|257|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+833|Humble Beginnings (2026)|Cameron Lee Simpson|290|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+834|The Amazon (2026)|Cameron Lee Simpson|175|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+835|Rubber Ball Rag (2025)|Cameron Lee Simpson|224|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+836|Greener Pastures (2026)|Cameron Lee Simpson|284|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+837|Brown Package Blues (2025)|Cameron Lee Simpson|361|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+838|Oklahoma Blues (2025)|Cameron Lee Simpson|519|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+839|Hannah's Rag (2018)|Cameron Lee Simpson|235|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+840|Deal With It (2024)|Cameron Lee Simpson|186|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+841|Buzz Off (2025)|Cameron Lee Simpson|213|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+842|Calcium (2024)|Cameron Lee Simpson|335|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+843|Zen In The Shadows (2025)|Cameron Lee Simpson|333|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+844|Foxglove Rag (2021)|Cameron Lee Simpson|342|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 710|L’Ondine, Op. 101|Chaminade|208|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 777|Valse d’automne, Op. 169|Chaminade|194|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 778|Nocturne, Op. 165|Chaminade|269|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
