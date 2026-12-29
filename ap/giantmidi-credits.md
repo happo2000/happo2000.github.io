@@ -57,7 +57,7 @@ Each row identifies the original dataset file and recording referenced in its fi
 | 482 | Elite Syncopations | Joplin | [Joplin, Scott, Elite Syncopations, A44QDL-K-bY.mid](https://www.youtube.com/watch?v=A44QDL-K-bY) | Whole transcription, converted |
 | 483 | Eugenia | Joplin | [Joplin, Scott, Eugenia, XAwA-OOzf7U.mid](https://www.youtube.com/watch?v=XAwA-OOzf7U) | Whole transcription, converted |
 | 485 | Maple Leaf Rag | Joplin | [Joplin, Scott, Maple Leaf Rag, pMAtL7n_-rc.mid](https://www.youtube.com/watch?v=pMAtL7n_-rc) | Whole transcription, converted |
-| 487 | Peacherine Rag | Joplin | [Joplin, Scott, Peacherine Rag, Z8c8eFXNolg.mid](https://www.youtube.com/watch?v=Z8c8eFXNolg) | Whole transcription, converted |
+| 487 | Peacherine Rag | Joplin | [Joplin, Scott, Peacherine Rag, Z8c8eFXNolg.mid](https://www.youtube.com/watch?v=Z8c8eFXNolg) | Former source for this slot. The current performance is by Cameron Lee Simpson. |
 | 496 | The Strenuous Life | Joplin | [Joplin, Scott, The Strenuous Life, urKxJJYvYcM.mid](https://www.youtube.com/watch?v=urKxJJYvYcM) | Whole transcription, converted |
 | 497 | Wall Street Rag | Joplin | [Joplin, Scott, Wall Street Rag, nA766ansgNc.mid](https://www.youtube.com/watch?v=nA766ansgNc) | Whole transcription, converted |
 | 503 | Jumelle qui joue | Kumar | [Kumar, Ramana, Jumelle qui joue, rxteX5yL2yc.mid](https://www.youtube.com/watch?v=rxteX5yL2yc) | Whole transcription, converted |
