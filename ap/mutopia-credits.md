@@ -100,9 +100,9 @@ These terms apply to the listed songs individually, independently of the other c
 | 488 | [Pineapple Rag](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1899) | Joplin | Coyau | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 489 | [Search-Light Rag](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=275) | Joplin | Chris Sawer | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 490 | [Solace](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=482) | Joplin | Magnus Lewis-Smith | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
-| 491 | [Something Doing](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1541) | Joplin | Benjamin Bloomfield | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
+| 491 | [Something Doing](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1541) | Joplin | Benjamin Bloomfield (former source) | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 492 | [Sugar Cane](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=467) | Joplin | Daniel Škarda | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
-| 493 | [Sun Flower Slow Drag](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=465) | Joplin | Daniel Škarda | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
+| 493 | [Sun Flower Slow Drag](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=465) | Joplin | Daniel Škarda (former source) | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 494 | [The Easy Winners](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=352) | Joplin | Tom Harke | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 495 | [The Entertainer](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263) | Joplin | Chris Sawer | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 498 | [Ladoiska](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=678) | Kruetzer | Martin Usher | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |

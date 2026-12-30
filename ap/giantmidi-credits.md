@@ -168,7 +168,7 @@ Each row identifies the original dataset file and recording referenced in its fi
 | 779 | Impromptu in E major | Clara Schumann | [Schumann, Clara, Impromptu in E major, -Fv6aluZBhY.mid](https://www.youtube.com/watch?v=-Fv6aluZBhY) | Whole transcription, converted |
 | 780 | Romance variée, Op. 3 | Clara Schumann | [Schumann, Clara, Romance variée, Op.3, IxZCUZxQU4Y.mid](https://www.youtube.com/watch?v=IxZCUZxQU4Y) | Whole transcription, converted |
 | 781 | Aria | Palmgren | [Palmgren, Selim, Aria, txmpHhYgaIs.mid](https://www.youtube.com/watch?v=txmpHhYgaIs) | Whole transcription, converted |
-| 782 | Heliotrope Bouquet (with Louis Chauvin) | Joplin | [Joplin, Scott, Heliotrope Bouquet, XnCFAjnYqyk.mid](https://www.youtube.com/watch?v=XnCFAjnYqyk) | Whole transcription, converted |
+| 782 | Heliotrope Bouquet (with Louis Chauvin) | Joplin | [Joplin, Scott, Heliotrope Bouquet, XnCFAjnYqyk.mid](https://www.youtube.com/watch?v=XnCFAjnYqyk) | Former source for this slot. The current performance is by Cameron Lee Simpson. |
 | 783 | Euphonic Sounds | Joplin | [Joplin, Scott, Euphonic Sounds, DXg3b35T1iw.mid](https://www.youtube.com/watch?v=DXg3b35T1iw) | Whole transcription, converted |
 | 784 | The Cascades | Joplin | [Joplin, Scott, The Cascades, TZVoFl_fD2k.mid](https://www.youtube.com/watch?v=TZVoFl_fD2k) | Whole transcription, converted |
 | 785 | Weeping Willow | Joplin | [Joplin, Scott, Weeping Willow, hrhgvBd5puo.mid](https://www.youtube.com/watch?v=hrhgvBd5puo) | Whole transcription, converted |
