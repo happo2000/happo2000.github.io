@@ -203,6 +203,15 @@
 842|Calcium (2024)|Cameron Lee Simpson|335|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 843|Zen In The Shadows (2025)|Cameron Lee Simpson|333|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 844|Foxglove Rag (2021)|Cameron Lee Simpson|342|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+846|24th Street Rag (2026)|Cameron Lee Simpson|223|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+847|Arctic Blizzard (2026)|Cameron Lee Simpson|190|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+848|Waves (2026)|Cameron Lee Simpson|393|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+849|Vibrant (2021)|Cameron Lee Simpson|276|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+850|Thorns & Roses (2025)|Cameron Lee Simpson|303|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+851|The Scavenger (2026)|Cameron Lee Simpson|300|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+852|The Culture Vulture Rag (2024)|Cameron Lee Simpson|253|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+853|The Gingerbread Man (2026)|Cameron Lee Simpson|190|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
+854|Stealth Bomber Fox-Trot (2024)|Cameron Lee Simpson|249|Composed by Cameron Lee Simpson (CC BY-SA 4.0)
 710|L’Ondine, Op. 101|Chaminade|208|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 777|Valse d’automne, Op. 169|Chaminade|194|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 778|Nocturne, Op. 165|Chaminade|269|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
