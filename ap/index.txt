@@ -134,6 +134,11 @@
 713|Elegy, Op. 46|Bortkiewicz|280|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 719|Minuit, Op. 5|Bortkiewicz|596|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 794|Ballade, Op. 42|Bortkiewicz|434|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+987|Esquisses de Crimée, Op. 8 (complete)|Bortkiewicz|953|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+988|Esquisses de Crimée, Op. 8: 1. Les Rochers d’Outche-Coche|Bortkiewicz|386|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+989|Esquisses de Crimée, Op. 8: 2. Caprices de la Mer|Bortkiewicz|191|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+990|Esquisses de Crimée, Op. 8: 3a. Idylle orientale|Bortkiewicz|220|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+991|Esquisses de Crimée, Op. 8: 3b. Chaos|Bortkiewicz|140|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
 53|Sonata C major, Op. 1: I. Allegro|Brahms|692|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 54|Sonata C major, Op. 1: II. Andante|Brahms|284|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 55|Sonata C major, Op. 1: III. Scherzo|Brahms|384|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -389,6 +394,20 @@
 751|Humoresques, Op. 101: No. 7|Dvořák|150|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 752|Humoresques, Op. 101: No. 8|Dvořák|161|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 795|Dumka, Op. 35|Dvořák|418|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+949|Poetic Tone Pictures, Op. 85 (complete)|Dvořák|3187|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+950|Poetic Tone Pictures, Op. 85: 1. Twilight Way|Dvořák|306|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+951|Poetic Tone Pictures, Op. 85: 2. Toying|Dvořák|264|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+952|Poetic Tone Pictures, Op. 85: 3. In the Old Castle|Dvořák|254|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+953|Poetic Tone Pictures, Op. 85: 4. Spring Song|Dvořák|243|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+954|Poetic Tone Pictures, Op. 85: 5. Peasant Ballad|Dvořák|216|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+955|Poetic Tone Pictures, Op. 85: 6. Reverie|Dvořák|241|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+956|Poetic Tone Pictures, Op. 85: 7. Furiant|Dvořák|166|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+957|Poetic Tone Pictures, Op. 85: 8. Goblins’ Dance|Dvořák|189|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+958|Poetic Tone Pictures, Op. 85: 9. Serenade|Dvořák|267|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+959|Poetic Tone Pictures, Op. 85: 10. Bacchanalia|Dvořák|265|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+960|Poetic Tone Pictures, Op. 85: 11. Tittle-Tattle|Dvořák|236|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+961|Poetic Tone Pictures, Op. 85: 12. At a Hero’s Grave|Dvořák|326|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+962|Poetic Tone Pictures, Op. 85: 13. On the Holy Mountain|Dvořák|178|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
 704|Barcarolle No. 1, Op. 26|Fauré|247|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 705|Nocturne No. 6, Op. 63|Fauré|473|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 765|Nocturne No. 4, Op. 36|Fauré|449|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
@@ -425,6 +444,17 @@
 798|Carezza, Op. 38|Granados|362|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 799|El pelele|Granados|244|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 939|A la Cubana, Op. 36|Granados|233|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+969|Cuentos de la juventud, Op. 1 (complete)|Granados|1264|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); complete collection extracted and converted
+970|Cuentos de la juventud, Op. 1: 1. Dedicatoria|Granados|62|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+971|Cuentos de la juventud, Op. 1: 2. La mendiga|Granados|210|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+972|Cuentos de la juventud, Op. 1: 3. Canción de mayo|Granados|139|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+973|Cuentos de la juventud, Op. 1: 4. Cuento viejo|Granados|130|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+974|Cuentos de la juventud, Op. 1: 5. Viniendo de la fuente|Granados|83|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+975|Cuentos de la juventud, Op. 1: 6. Lento con ternura|Granados|76|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+976|Cuentos de la juventud, Op. 1: 7. Recuerdos de la infancia|Granados|106|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+977|Cuentos de la juventud, Op. 1: 8. El fantasma|Granados|145|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+978|Cuentos de la juventud, Op. 1: 9. La huérfana|Granados|126|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+979|Cuentos de la juventud, Op. 1: 10. Marcha|Granados|151|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
 152|Lyric Pieces Book I, Op. 12: No. 2 - Valse|Grieg|110|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 153|Lyric Pieces Book I, Op. 12: No. 3 - Watchman's song|Grieg|148|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 154|Lyric Pieces Book I, Op. 12: No. 4 - Fairy Dance|Grieg|56|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
@@ -446,6 +476,12 @@
 475|In the Hall of the Mountain King — Op. 46, No. 4|Grieg|147|Coyau, Mutopia #1888 (Public Domain); converted
 476|Lualåt (The Mountaineer's Song) — Op. 73, No. 7|Grieg|284|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 791|Ballade, Op. 24|Grieg|1149|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+963|Lyric Pieces, Book VIII, Op. 65 (complete)|Grieg|1368|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+964|Lyric Pieces, Book VIII, Op. 65: 1. From Early Years|Grieg|280|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+965|Lyric Pieces, Book VIII, Op. 65: 2. Peasant’s Song|Grieg|110|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+966|Lyric Pieces, Book VIII, Op. 65: 3. Melancholy|Grieg|236|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+967|Lyric Pieces, Book VIII, Op. 65: 4. Salon|Grieg|133|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+968|Lyric Pieces, Book VIII, Op. 65: 5. Ballad|Grieg|188|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
 477|Sonatina in B-flat Major — HWV 585|Handel|47|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 858|Air in E major, HWV 425|Handel|208|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 859|Chaconne in G major, HWV 435|Handel|473|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
@@ -581,6 +617,13 @@
 518|Scherzo in E minor — Op. 16, No. 2|Mendelssohn|145|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted
 800|The Last Rose of Summer, Op. 15|Mendelssohn|416|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 801|Variations sérieuses, Op. 54|Mendelssohn|747|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+980|Songs Without Words, Book IV, Op. 53 (complete)|Mendelssohn|1263|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
+981|Songs Without Words, Book IV, Op. 53: 1. Andante con moto|Mendelssohn|234|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+982|Songs Without Words, Book IV, Op. 53: 2. Allegro non troppo|Mendelssohn|177|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+983|Songs Without Words, Book IV, Op. 53: 3. Presto agitato|Mendelssohn|209|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+984|Songs Without Words, Book IV, Op. 53: 4. Adagio|Mendelssohn|223|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+985|Songs Without Words, Book IV, Op. 53: 5. Volkslied|Mendelssohn|176|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
+986|Songs Without Words, Book IV, Op. 53: 6. Molto Allegro vivace|Mendelssohn|225|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); movement extracted and converted
 519|La Bayadère - Acte II|Minkus|232|Laurence Sardain, Mutopia #892 (Public Domain); converted; velocity normalized
 220|Étincelles, Op. 36: No. 6|Moszkowski|151|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 221|Sonata No. 8 D major, KV 311: I. Allegro con spirito|Mozart|262|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
