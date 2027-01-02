@@ -59,7 +59,7 @@ Each row identifies the original dataset file and recording referenced in its fi
 | 485 | Maple Leaf Rag | Joplin | [Joplin, Scott, Maple Leaf Rag, pMAtL7n_-rc.mid](https://www.youtube.com/watch?v=pMAtL7n_-rc) | Whole transcription, converted |
 | 487 | Peacherine Rag | Joplin | [Joplin, Scott, Peacherine Rag, Z8c8eFXNolg.mid](https://www.youtube.com/watch?v=Z8c8eFXNolg) | Former source for this slot. The current performance is by Cameron Lee Simpson. |
 | 496 | The Strenuous Life | Joplin | [Joplin, Scott, The Strenuous Life, urKxJJYvYcM.mid](https://www.youtube.com/watch?v=urKxJJYvYcM) | Whole transcription, converted |
-| 497 | Wall Street Rag | Joplin | [Joplin, Scott, Wall Street Rag, nA766ansgNc.mid](https://www.youtube.com/watch?v=nA766ansgNc) | Whole transcription, converted |
+| 497 | Wall Street Rag | Joplin | [Joplin, Scott, Wall Street Rag, nA766ansgNc.mid](https://www.youtube.com/watch?v=nA766ansgNc) | Former source for this slot. The current performance is by Cameron Lee Simpson. |
 | 503 | Jumelle qui joue | Kumar | [Kumar, Ramana, Jumelle qui joue, rxteX5yL2yc.mid](https://www.youtube.com/watch?v=rxteX5yL2yc) | Whole transcription, converted |
 | 510 | Consolation, S.172 No.1 | Liszt | [Liszt, Franz, Consolations, S.172, sUDqX4AZL7w.mid](https://www.youtube.com/watch?v=sUDqX4AZL7w) | Piece extracted (0:00:00.651–0:01:37.234), converted |
 | 512 | Consolation, S.172 No.4 | Liszt | [Liszt, Franz, Consolations, S.172, sUDqX4AZL7w.mid](https://www.youtube.com/watch?v=sUDqX4AZL7w) | Piece extracted (0:10:13.753–0:13:28.406), converted |
