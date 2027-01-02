@@ -35,6 +35,7 @@ Each row identifies the original dataset file and recording referenced in its fi
 | 401 | 2. Intermezzo — Op. 118, No. 2 | Brahms | [Bendel, Franz, 3 Piano Pieces, Op.118, WXnojYMsYmA.mid](https://www.youtube.com/watch?v=WXnojYMsYmA) | Piece extracted (0:23:13.309–0:29:10.116), converted |
 | 402 | Waltz No. 10 — Op. 39 | Brahms | [Brahms, Johannes, 16 Waltzes, Op.39, wZIG80RIflU.mid](https://www.youtube.com/watch?v=wZIG80RIflU) | Piece extracted (0:12:15.824–0:12:52.207), converted |
 | 403 | Waltz No. 15 — Op. 39 | Brahms | [Brahms, Johannes, 16 Waltzes, Op.39, wZIG80RIflU.mid](https://www.youtube.com/watch?v=wZIG80RIflU) | Piece extracted (0:18:17.150–0:19:52.711), converted |
+| 424 | Ballade No. 4, Op. 52 | Chopin | [Chopin, Frédéric, Ballade No.4, Op.52, 7tmQSWuYwrI.mid](https://www.youtube.com/watch?v=7tmQSWuYwrI) | Whole transcription, converted |
 | 427 | Mazurka: Op.33, No.1 | Chopin | [Chopin, Frédéric, Mazurkas, Op.33, irNgKtwPIF0.mid](https://www.youtube.com/watch?v=irNgKtwPIF0) | Piece extracted (0:00:17.365–0:01:44.546), converted |
 | 428 | Mazurka: Op.6, No.1 | Chopin | [Chopin, Frédéric, Mazurkas, Op.6, _6k8CUmtRE8.mid](https://www.youtube.com/watch?v=_6k8CUmtRE8) | Piece extracted (0:00:00.443–0:02:45.602), converted |
 | 429 | Nocturne — Op. 9, No. 2 | Chopin | [Chopin, Frédéric, Nocturnes, Op.9, 9E6b3swbnWg.mid](https://www.youtube.com/watch?v=9E6b3swbnWg) | Whole transcription, converted |

@@ -295,7 +295,7 @@
 117|Piano sonata No. 2 Bb minor, Op. 35: IV. Presto|Chopin|84|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 118|Polonaise Ab major, Op. 53|Chopin|355|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
 119|Fantaisie-Impromptu, Op. 66|Chopin|276|MIDI by Bernd Krueger, piano-midi.de (CC BY-SA 3.0 DE)
-424|Ballade number 4 — O 52|Chopin|719|Bruce J Keeler, Mutopia #422 (Public Domain); converted
+424|Ballade No. 4, Op. 52|Chopin|640|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); converted
 425|Etüde a-moll — Op. 10, No. 2|Chopin|84|Roland Goretzki, Mutopia #508 (Public Domain); converted; velocity normalized
 426|Etüde f-moll — Op. 10, No. 9|Chopin|85|Roland Goretzki, Mutopia #484 (Public Domain); converted
 427|Mazurka: Op.33, No.1|Chopin|86|Qiuqiang Kong, Bochen Li, Jitong Chen, Yuxuan Wang, GiantMIDI-Piano (CC BY 4.0); piece extracted and converted

@@ -1,6 +1,6 @@
 # Mutopia Project — solo-piano credits
 
-The 269 pieces listed below were downloaded from [The Mutopia Project](https://www.mutopiaproject.org/) on December 20, 2026. The other original downloads are retained as source material. GiantMIDI-Piano replacements are credited separately.
+The 268 pieces listed below were downloaded from [The Mutopia Project](https://www.mutopiaproject.org/) on December 20, 2026. The other original downloads are retained as source material. GiantMIDI-Piano replacements are credited separately.
 Each linked item page identifies its contributor and source edition. The named contributor below is the maintainer credited by Mutopia.
 Original MIDI files are retained in the Unity project; hosted song files are adaptations converted to its compact note format. Performances marked velocity normalized in the song index were also uniformly attenuated during conversion.
 The table states the licence for each original and converted file. Public-domain entries remain public domain.
@@ -56,7 +56,6 @@ These terms apply to the listed songs individually, independently of the other c
 | 421 | [Le Courant Limpide — Opus 100.](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=216) | Burgmueller | Bas Wassink | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 422 | [Progrès — Opus 100.](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=215) | Burgmueller | Bas Wassink | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 423 | [Tendre Fleur — Opus 100.](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=221) | Burgmueller | Bas Wassink | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
-| 424 | [Ballade number 4 — O 52](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=422) | Chopin | Bruce J Keeler | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 425 | [Etüde a-moll — Op. 10, No. 2](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=508) | Chopin | Roland Goretzki | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 426 | [Etüde f-moll — Op. 10, No. 9](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=484) | Chopin | Roland Goretzki | [Public Domain](http://creativecommons.org/licenses/publicdomain/) |
 | 430 | [Nocturne No. 1 in B-flat minor — Op. 9, No. 1](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=582) | Chopin | Benjamin D. Esham | [CC BY-SA 2.5](http://creativecommons.org/licenses/by-sa/2.5/) |
